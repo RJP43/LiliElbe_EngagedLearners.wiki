@@ -1,11 +1,9 @@
-# Required Course Readings: 
- 
-## Full-length narratives:
+# Full-length narratives:
 * Barnes, Djuna. Nightwood (1936)  
 * Hall, Radclyffe. The Well of Loneliness (1928)  
 * Hoyer, Niels, ed. Man into Woman (1933)  
   
-## Essays: 
+# Essays: 
 * Amin, Kadji, “Glands, Eugenics, and Rejuvenation in Man into Woman (2018) 
 * Caughie, Datskou, and Parker, “Storm Clouds on the Horizon” (2018)
 * Stone, Sandy. “The Empire Strikes Back” (1992)
