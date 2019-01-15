@@ -1,3 +1,7 @@
+# Engaged Learners' Survey  
+This survey helps the Lili Elbe Digital Archive project team assess our students' digital literacy and determine areas of interest/skills related to the project's continual development. Please note, not all of the technologies mentioned in this survey will be prioritized in the engaged learning course; however, it is important that you answer ALL of the questions as honestly as possible in order for us to adjust our course materials. Please know you are not expected to have any experience with digital language/software. We are only surveying the level of the class as a whole.  
+Please complete [this survey](https://docs.google.com/forms/d/e/1FAIpQLScgWxgLPNLUVqZAmhf6eJAskp8Oaw1h1rq5NdMjvWKkU14mCg/viewform) by **January 17th**.  
+   
 # Getting Started with GitHub  
   
 Here is the link to our GitHub Repository - http://bit.ly/ELEarners.  
