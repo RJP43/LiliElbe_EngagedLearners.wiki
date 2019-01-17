@@ -8,7 +8,7 @@ Here is the link to our GitHub Repository - http://bit.ly/ELEarners.
 Each of you will need to create a GitHub account prior to our first class meeting in February.  
 As you are preparing for our February meetings, GitHub Guides - https://guides.github.com/ - is a great resource for learning more about using GitHub and I encourage each of you to engage with the tutorials there prior to our first February class meeting.  Please reach out with any questions - rparker3 (at) luc (dot) edu!   
   
-It is simple!    
+## Steps to Creating an Account      
   
 1. Go to github.com to set up your free account. You can use whatever GitHub handle you want (that is @blahblah). When you go to sign up it is just like signing up for Instagram or Twitter in the sense that you do not put the @ symbol before your username when you are creating it. The @ is a feature only to be used when mentioning or pinging someone on the platform.   
 2. Under "Choose a Plan" - select "Free"    
