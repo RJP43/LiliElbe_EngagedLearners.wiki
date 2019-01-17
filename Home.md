@@ -1,1 +1,1 @@
-Welcome to the LiliElbe_EngagedLearners wiki!
+![Lili Elbe Digital Archive logo featuring Lili's silhouette (standing with hand on hip). Her silhouette consists of multiple pieces with each piece of her body color-coordinated with the digital archive's site colors.](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/LiliLogo.png)
