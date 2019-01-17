@@ -1,1 +1,5 @@
+[Meet our Spring 2019 Engaged Learners](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Spring-2019---Dr.-Caughie's-Engaged-Learners)  
+  
+Engaged Learners please begin with our [Welcome Wiki Page](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Welcome-Lili-Elbe-Engaged-Learners!) 
+
 ![Lili Elbe Digital Archive logo featuring Lili's silhouette (standing with hand on hip). Her silhouette consists of multiple pieces with each piece of her body color-coordinated with the digital archive's site colors.](https://raw.githubusercontent.com/RJP43/LiliElbe_EngagedLearners/03828e5321ab3e1412a6b373938baf00973fb813/LiliLogo.png)
