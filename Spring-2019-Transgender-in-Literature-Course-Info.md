@@ -1,3 +1,7 @@
+# Quick Links  
+Our Sakai Homepage: https://sakai.luc.edu/x/u42wPb   
+Rebecca Parker's Office Hours and Tech. Team Calendar: http://bit.ly/2MdASUn   
+
 # Required Course Readings
   
 ## Full-length narratives:
