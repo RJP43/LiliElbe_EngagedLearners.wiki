@@ -19,3 +19,7 @@ As you are preparing for our February meetings, GitHub Guides - https://guides.g
 7. Click on “watch” (in the upper right-hand corner of our class repository) in order for an email to be sent to you any time anyone updates something in our GitHub repository.   
 8. Click on “star” (also in the upper right-hand corner) so our class repository appears on your main GitHub dashboard/newsfeed.    
 9. Accept invitation from me to collaborate either via GitHub or your email.   
+  
+# _Next Steps..._
+Become familiar with your fellow [Engaged Learners' GitHub handles](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Spring-2019---Dr.-Caughie's-Engaged-Learners) and preferred pronouns.  
+Review and adopt our [Working-in-GitHub Course Workflow and Digital Etiquette Expectations](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Working-in-GitHub).   
