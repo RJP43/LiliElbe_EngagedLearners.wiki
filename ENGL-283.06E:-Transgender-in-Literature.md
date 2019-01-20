@@ -18,5 +18,10 @@ Hoyer, Niels, ed. _Man into Woman_ (1933)
 Amin, Kadji, “Glands, Eugenics, and Rejuventation in Man into Woman (2018)  
 Stone, Sandy. “The Empire Strikes Back” (1992)  
 Stryker, Susan. Chapters 1 and 2 from [Transgender History (2008)](https://ebookcentral.proquest.com/lib/luc/reader.action?docID=680024&ppg=1)     
+  
+
+***  
+   
+_**Meet our [Spring 2019 Engaged Learners](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Spring-2019---Dr.-Caughie's-Engaged-Learners).**_ 
 
  
