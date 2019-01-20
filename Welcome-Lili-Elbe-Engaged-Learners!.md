@@ -18,8 +18,4 @@ As you are preparing for our February meetings, GitHub Guides - https://guides.g
 6. Navigate to our class repository - http://bit.ly/ELEarners  
 7. Click on “watch” (in the upper right-hand corner of our class repository) in order for an email to be sent to you any time anyone updates something in our GitHub repository.   
 8. Click on “star” (also in the upper right-hand corner) so our class repository appears on your main GitHub dashboard/newsfeed.    
-9. Accept invitation from me to collaborate either via GitHub or your email.  
-  
-***  
-# Quick Tips for Using Git  
-*coming soon*
+9. Accept invitation from me to collaborate either via GitHub or your email.   
