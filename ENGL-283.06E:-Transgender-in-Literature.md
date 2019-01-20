@@ -11,9 +11,9 @@ The class format will combine discussions of the readings in transgender history
 Pamela L. Caughie, Emily Datskou & Rebecca Parker (2018) “Storm clouds on the horizon: feminist ontologies and the problem of gender,” _Feminist Modernist Studies_, 1:3, 230-242, [DOI: 10.1080/24692921.2018.1505819](https://doi.org/10.1080/24692921.2018.1505819)   
 ## *Otherwise...*   
 **Full-length narratives:**  
-Barnes, Djuna. Nightwood (1936)  
-Hall, Radclyffe. The Well of Loneliness (1928)  
-Hoyer, Niels, ed. Man into Woman (1933)  
+Barnes, Djuna. _Nightwood_ (1936)  
+Hall, Radclyffe. _The Well of Loneliness_ (1928)  
+Hoyer, Niels, ed. _Man into Woman_ (1933)  
 **Essays:**  
 Amin, Kadji, “Glands, Eugenics, and Rejuventation in Man into Woman (2018)  
 Stone, Sandy. “The Empire Strikes Back” (1992)  
