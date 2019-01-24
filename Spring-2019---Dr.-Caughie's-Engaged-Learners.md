@@ -14,7 +14,7 @@ Cristiana -  - she/her/hers
 Elle -  - she/her/hers  **needs to take survey**  
 Grace -  - she/her/hers   
 Aliana -  - she/her/hers   
-Galo -  - he/him/his     
+Jaquin (spelling?) -  - he/him/his     
 Katie -  - she/her/hers     
 Scholastique -  - she/her/hers     
 Sophie -  - she/her/hers   
