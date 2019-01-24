@@ -7,7 +7,7 @@ Zanabe -  - she/her/hers
 Tatjana -  - she/her/hers     
    
 **Students**   
-Jackie -  - unspecified  
+Jackie -  - she/her/hers   
 Adeline -  - they/them    
 Kate - [@katebarrettmurphy](https://github.com/katebarrettmurphy) - she/her/hers     
 Cristiana -  - she/her/hers   
