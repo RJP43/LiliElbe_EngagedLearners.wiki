@@ -18,7 +18,7 @@ Galo -  - he/him/his
 Katelyn -  - she/her/hers     
 Scholastique -  - she/her/hers     
 Sophia -  - she/her/hers   
-Katarzyna -  - she/her/hers   
+Kat -  - she/her/hers   
 Elizabeth -  - she/her/hers   
 Amanda -  - unspecified  **needs to take survey**  
 Audrey -  - unspecified  **needs to take survey**  
