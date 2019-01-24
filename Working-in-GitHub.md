@@ -6,6 +6,12 @@ Since we are working in a collaborative digital space **please be careful not to
 Because every student is added as a direct collaborator of this repository you all have the ability to delete/change any part of this repository including these wiki pages; therefore, **it is extremely important that you are navigating this space in a careful manner so as to not delete or change any of my instructions, lessons, or exercises**.   
     
 # Course Workflow    
+On the first day of class we will add each of you as collaborators on this repository. Please note that you will be removed as collaborators at the end of the semester to prevent accidental editing; however, the history of your mark on the project will forever exist in the repository's history. We have structured this course so students interacting with the course materials and exercises can visit the repository merely as a course website/resource or as an active social community.  
+## Using our Issues Board    
+*coming soon*  
+## Using our Projects Board  
+*coming soon*  
+## Uploading Troublesome or Example Code  
 *coming soon*  
   
 # Project Team Workflow  
