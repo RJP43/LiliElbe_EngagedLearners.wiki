@@ -16,7 +16,7 @@ Grace -  - she/her/hers
 Aliana -  - she/her/hers   
 Galo -  - he/him/his     
 Katelyn -  - she/her/hers     
-Scholastique -  - unspecified  **needs to take survey**   
+Scholastique -  - she/her/hers     
 Sophia -  - she/her/hers   
 Katarzyna -  - she/her/hers   
 Elizabeth -  - she/her/hers   
