@@ -1,3 +1,4 @@
+# What is XML?  
 *coming soon*  
   
 ## Well-Formed XML  
@@ -7,4 +8,16 @@
 3. Every XML element must have a closing tag or be self-closing. Additionally, XML tags are case sensitive; herefore, start and end tags must be written with the same case.  
 ![image of example XML element: <element attribute="attribteValue">Hello I am the content of this element.</element>](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/element.jpg)  
 4. All XML elements must be properly nested within each other. "Properly nested" simply means....*to be continued*  
-5. Attribute values must always be quoted.  
+5. Attribute values must always be quoted.   
+  
+## XML Reserved Characters & How To Escape Them
+`<` less than - `&lt;`      
+`>` greater than - `&gt;`  
+`&` ampersand - `&amp;`  	    
+`'` apostrophe - `&apos;`    
+`"` quotation mark - `&quot;`   
+  
+## XML Comments  
+The syntax for writing comments in XML is:  
+`<!-- This is a comment -->`  
+Two dashes in the middle of a comment are not allowed. 	
