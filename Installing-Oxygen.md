@@ -19,4 +19,4 @@ Select the installation that fits your platform: Windows, Mac, or Linux and vers
 -------END-LICENSE-KEY-------
 ````  
   
-**Don't worry if oXygen looks baffling at first--we'll be orienting you to it!** 
+:point_right:**Don't worry if oXygen looks baffling at first--we'll be orienting you to it!**:point_left:
