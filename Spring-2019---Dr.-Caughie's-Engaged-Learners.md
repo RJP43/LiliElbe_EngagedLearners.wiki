@@ -1,6 +1,6 @@
 **Instructors:**  
 Rebecca / Miss Parker - rparker3 (at) luc (dot) edu - [@RJP43](https://github.com/RJP43) - she/her/hers  
-Dr. Caughie - pcaugi (at) luc (dot) edu - she/her/hers      
+Dr. Caughie - pcaughi (at) luc (dot) edu - she/her/hers      
    
 **Experienced Learners**  
 Zanabe -  - she/her/hers    
