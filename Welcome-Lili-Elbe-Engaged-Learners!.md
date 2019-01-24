@@ -23,4 +23,4 @@ As you are preparing for our February meetings, GitHub Guides - https://guides.g
 # _Next Steps..._  
 [Install oXygen](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Installing-Oxygen)   
 Become familiar with your fellow [Engaged Learners' GitHub handles and preferred pronouns](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Spring-2019---Dr.-Caughie's-Engaged-Learners).  
-Review and adopt our [Working-in-GitHub Course Workflow and Digital Etiquette Expectations](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Working-in-GitHub).   
+Review and adopt our [Working-in-GitHub Course Workflow](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Working-in-GitHub#course-workflow) and Digital Etiquette Expectations](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Working-in-GitHub#digital-etiquette-expectations).   
