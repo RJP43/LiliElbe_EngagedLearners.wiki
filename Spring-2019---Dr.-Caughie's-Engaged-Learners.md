@@ -11,13 +11,13 @@ Jackie -  - unspecified
 Adeline -  - they/them    
 Kate - [@katebarrettmurphy](https://github.com/katebarrettmurphy) - she/her/hers     
 Cristiana -  - she/her/hers   
-Elle -  - unspecified  **needs to take survey**  
+Elle -  - she/her/hers  **needs to take survey**  
 Grace -  - she/her/hers   
 Aliana -  - she/her/hers   
 Galo -  - he/him/his     
-Katelyn -  - she/her/hers     
+Katie -  - she/her/hers     
 Scholastique -  - she/her/hers     
-Sophia -  - she/her/hers   
+Sophie -  - she/her/hers   
 Kat -  - she/her/hers   
 Elizabeth -  - she/her/hers   
 Amanda -  - unspecified  **needs to take survey**  
@@ -30,6 +30,6 @@ Samantha -  - unspecified
 Nichole -  - unspecified  
 Katherine -  - she/her/hers   
 Jade -  - she/her/hers    
-Christina -  - she/her/hers   
+Tina -  - she/her/hers   
 Anais -  - she/her/hers   
 Ran -  - unspecified  **needs to take survey**   
