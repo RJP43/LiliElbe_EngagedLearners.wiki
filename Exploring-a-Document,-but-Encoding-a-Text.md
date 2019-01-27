@@ -29,10 +29,7 @@ XML is more interested in the meaning of data than in its presentation. While mo
 ![a data tree with book as the root and page divisions as the youngest child](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_FamilyTree.jpg)  
 3. [Boxes in Boxes](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_BoxesInBoxes.jpg)  
 ![a data visualization of a book's content divided out into boxes sitting within other boxes with book being the outer box and page divisions being the smallest most internal box](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_BoxesInBoxes.jpg)
-  
-## [This is an example outline-view of an XML file.](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_outlineView.jpg)  
-![screenshot of oXygen outline view for the Danish MIW edition](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_outlineView.jpg)   
-   
+     
 ## XML Reserved Characters & How To Escape Them
 `<` less than - `&lt;`      
 `>` greater than - `&gt;`  
@@ -43,4 +40,7 @@ XML is more interested in the meaning of data than in its presentation. While mo
 ## XML Comments  
 The syntax for writing comments in XML is:  
 `<!-- This is a comment -->`  
-_Note: Two dashes in the middle of a comment are not allowed._ 	
+_Note: Two dashes in the middle of a comment are not allowed._ 
+  
+## [This is an example outline-view of an XML file.](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_outlineView.jpg)  
+![screenshot of oXygen outline view for the Danish MIW edition](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_outlineView.jpg)   
