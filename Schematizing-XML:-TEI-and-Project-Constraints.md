@@ -1,1 +1,1 @@
-*coming soon*
+XML can be schema checked so that only certain elements and attribute values are permitted and to define a particular structure to the existing well-formed hierarchy of XML - such validation abilities are what has brought us the TEI.
