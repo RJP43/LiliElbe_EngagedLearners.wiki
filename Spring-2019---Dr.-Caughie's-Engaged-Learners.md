@@ -11,7 +11,7 @@ Jackie -  - she/her/hers
 Adeline -  - they/them    
 Kate - [@katebarrettmurphy](https://github.com/katebarrettmurphy) - she/her/hers     
 Cristiana -  - she/her/hers   
-Elle -  - she/her/hers  **needs to take survey**  
+Elle -  - she/her/hers   
 Grace -  - she/her/hers   
 Aliana -  - she/her/hers   
 Jocquin (spelling?) -  - he/him/his     
@@ -24,12 +24,12 @@ Amanda -  - unspecified  **needs to take survey**
 Audrey -  - unspecified  **needs to take survey**  
 Bennet -  - he/him/his    
 Eleni -  - unspecified     
-Danica -  - she/her/hers     
+Danica - [@dpedz](https://github.com/dpedz) - she/her/hers     
 Wagme -  - he/him/his      
-Samantha -  - unspecified    
-Nichole -  - unspecified  
+Samantha -  - she/her/hers   
+Nichole -  - she/her/hers   
 Katherine -  - she/her/hers   
 Jade -  - she/her/hers    
 Tina -  - she/her/hers   
 Anais -  - she/her/hers   
-Ran -  - unspecified  **needs to take survey**   
+Ran -  - she/her/hers    
