@@ -23,7 +23,7 @@ Elizabeth -  - she/her/hers
 Amanda -  - she/her/hers   
 Audrey -  - she/her/hers  
 Bennet -  - he/him/his    
-Eleni -  - unspecified     
+Eleni -  - she/her/hers       
 Danica - [@dpedz](https://github.com/dpedz) - she/her/hers     
 Wagme -  - he/him/his      
 Samantha -  - she/her/hers   
