@@ -8,7 +8,8 @@ Because every student is added as a direct collaborator of this repository you a
 # Course Workflow    
 On the first day of class we will add each of you as collaborators on this repository. Please note that you will be removed as collaborators at the end of the semester to prevent accidental editing; however, the history of your mark on the project will forever exist in the repository's history. We have structured this course so students interacting with the course materials and exercises can visit the repository merely as a course website/resource or as an active social community.  
 ## Using our Issues Board    
-*coming soon*  
+The issues board is where we expect the most interaction between learners. While the board hosts our discussion threads for weeks 3 & 4, it is also a place for learners to come with assignment questions and course assistance. Think of this space as a community discussion thread. When creating a new issue be sure to assign the issue a label from our [list of labels](https://github.com/RJP43/LiliElbe_EngagedLearners/labels). Labels help us to keep the issues board organized.   
+    
 ## Using our Projects Board  
 *coming soon*  
 ## Uploading Troublesome or Example Code  
