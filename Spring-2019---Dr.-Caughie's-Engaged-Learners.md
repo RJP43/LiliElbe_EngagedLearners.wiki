@@ -20,8 +20,8 @@ Scholastique -  - she/her/hers
 Sophie -  - she/her/hers   
 Kat -  - she/her/hers   
 Elizabeth -  - she/her/hers   
-Amanda -  - unspecified  **needs to take survey**  
-Audrey -  - unspecified  **needs to take survey**  
+Amanda -  - she/her/hers  **did not take survey**  
+Audrey -  - she/her/hers  **did not take survey**  
 Bennet -  - he/him/his    
 Eleni -  - unspecified     
 Danica - [@dpedz](https://github.com/dpedz) - she/her/hers     
