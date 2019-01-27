@@ -42,5 +42,9 @@ The syntax for writing comments in XML is:
 `<!-- This is a comment -->`  
 _Note: Two dashes in the middle of a comment are not allowed._ 
   
-## [This is an example outline-view of an XML file.](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_outlineView.jpg)  
+***  
+  
+# XML beyond Document Markup  
+  
+## [This is an XML file, in outline-view!](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_outlineView.jpg)  
 ![screenshot of oXygen outline view for the Danish MIW edition](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_outlineView.jpg)   
