@@ -4,10 +4,6 @@
   
 Generalizing from that sense, we define **_encoding_** as any means of making explicit an interpretation of a text using a markup language.
   
-**_document_** =  
-   
-**_text_** =   
-  
 # What is XML?  
  
 XML stands for e**X**tensible **M**arkup **L**anguage, and it’s a standard system for storing and accessing information used practically everywhere around the world. For our purposes as researchers, it’s an excellent method for storing information, and for preparing to share it with the public. We write XML to form hierarchies (or nested structures) of information in order to locate and extract said information (whether that be for presentation as HTML, creation of data visualizations, or more simply—information searchability.) **XML is interested in the meaning of data more than in its presentation.** While most other markup languages are concerned with mimicking how a document appears XML because it does not have a fixed set of tags can extend beyond presentation markup. This makes XML documents multi-purposing. So that you can mark up a text only once and then use it for multiple purposes.     
@@ -32,7 +28,7 @@ In special cases, XML elements can actually have no content at all! These are ca
   
 ## This is a XML Comment:  
 `<!-- comment text goes here -->`  
-_Note: Two dashes in the middle of a comment are not allowed._ When writing XML comments we recommend encoders to provide their intials and the date the comment is being left. We want you to think of XML comments as breadcrumbs to future encoders and processors of your XML; therefore, be sure to use complete sentences and leave logical comments that can be understood by others.  
+_Note: Two dashes in the middle of a comment are not allowed._ When writing XML comments we recommend encoders provide their initials and the date the comment is being left. We want you to think of XML comments as breadcrumbs to future encoders and processors of your XML; therefore, be sure to use complete sentences and leave logical comments that can be understood by others even after you are no longer working on the project.    
 
 ## These are XML Reserved Characters & How To Escape Them:
 `<` less than - `&lt;`      
@@ -40,11 +36,10 @@ _Note: Two dashes in the middle of a comment are not allowed._ When writing XML 
 `&` ampersand - `&amp;`  	    
 `'` apostrophe - `&apos;`    
 `"` quotation mark - `&quot;`   
+
+# Understanding the XML Hierarchy  
+Elements when brought together conform to a particular hierarchy. The following three analogies will help you better understand a *well-formed*, *properly-nested* XML hierarchy:  
   
-***
-  
-## XML Structure  
-Elements when brought together conform to a particular hierarchy. The following three analogies will help you better understand a *well-formed*, *properly-nested* XML hierarchy:
 1. [Nesting Dolls](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_nestingDolls.jpg)  
 ![photo of Russian Nesting Dolls with each doll sitting outside of their parent doll](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_nestingDolls.jpg)  
 Elements are Russian Nesting Dolls - “Well-formedness = Nested-ness” - Everything is properly delimited, There is a single root element (“the big doll”) that contains all of the other elements both structural and contextual in nature, No elements overlap 
@@ -56,9 +51,7 @@ Elements form trees - Reference relationships: Ancestor, Descendant, Sibling, Pa
 3. [Boxes in Boxes](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_BoxesInBoxes.jpg)  
 ![a data visualization of a book's content divided out into boxes sitting within other boxes with book being the outer box and page divisions being the smallest most internal box](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_BoxesInBoxes.jpg)  
 Elements are boxes - Attributes distinguish box types  
-
-***
-
+  
 # Rules for "Well-Formed" XML
   
 * The XML prolog is optional; however, if it exists, it must come first in the document.  
