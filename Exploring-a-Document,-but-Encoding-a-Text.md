@@ -51,13 +51,15 @@ Elements are Russian Nesting Dolls - “Well-formedness = Nested-ness” - Every
  
 2. [Family Tree](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_FamilyTree.jpg)  
 ![a data tree with book as the root and page divisions as the youngest child](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_FamilyTree.jpg)  
-Elements form trees - Reference relationships: Ancestor, Descendant, Sibling, Parent, Grandparent  
+Elements form trees - Reference relationships: Ancestor, Descendant, Sibling, Parent, Grandparent. Humanities scholars use XML to represent their documents because the tree model is convenient both as a logical representation (meaning some aspects of the inherent structure of documents are tree-like) and for programming purposes (meaning computers can process tree representations efficiently).    
   
 3. [Boxes in Boxes](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_BoxesInBoxes.jpg)  
 ![a data visualization of a book's content divided out into boxes sitting within other boxes with book being the outer box and page divisions being the smallest most internal box](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/XML_BoxesInBoxes.jpg)  
 Elements are boxes - Attributes distinguish box types  
 
-## RULES FOR "WELL-FORMEDNESS"  
+***
+
+# Rules for "Well-Formed" XML
   
 * The XML prolog is optional; however, if it exists, it must come first in the document.  
            _Example XML prolog:_ `<?xml version="1.0" encoding="UTF-8"?>`  
