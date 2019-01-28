@@ -1,5 +1,6 @@
 # Before our first February 5th class meeting   
 Please download and install, on your personal computers, the [oXygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html).   
+
 Select the installation that fits your platform: Windows, Mac, or Linux and version (32 or 64-bit).
 
 ## Notes for Installation  
