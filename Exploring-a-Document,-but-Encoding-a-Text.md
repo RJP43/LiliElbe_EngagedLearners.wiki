@@ -3,7 +3,11 @@
 **_markup language_** = set of markup conventions specifying how markup is to be distinguished from text, what markup is allowed, what markup is required, and what the markup means  
   
 Generalizing from that sense, we define **_encoding_** as any means of making explicit an interpretation of a text using a markup language.
-
+  
+**_document_** =  
+   
+**_text_** =   
+  
 # What is XML?  
  
 XML stands for e**X**tensible **M**arkup **L**anguage, and it’s a standard system for storing and accessing information used practically everywhere around the world. For our purposes as researchers, it’s an excellent method for storing information, and for preparing to share it with the public.  
