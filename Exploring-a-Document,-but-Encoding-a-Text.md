@@ -1,4 +1,3 @@
-# Markup, Markup Languages, Encoding  
 **_markup_** = annotation or other marks within a text intended to instruct a compositor, typist, or web developer how a particular passage should be printed, laid out, or displayed  
   
 **_markup language_** = set of markup conventions specifying how markup is to be distinguished from text, what markup is allowed, what markup is required, and what the markup means  
