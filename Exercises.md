@@ -4,6 +4,6 @@
 4. [TEI Header Exercise 1](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/Exercises/TEIheader_exercise_01.md)   
 5. [TEI Header Exercise 2](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/Exercises/TEIheader_exercise_02.md)   
 6. Comment on [Let's Discuss "Storm Clouds on the Horizon" Issue #1](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/1)   
-7. [XPath/RegEx Exercise](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/Exercises/XPath-Regex_exercise.md)    
+7.  TBD    
 8. Comment on [Let's Discuss Project Assignments Issue #2](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/2)   
 9. Email project team's distribution of work to Dr. Caughie and Rebecca  
