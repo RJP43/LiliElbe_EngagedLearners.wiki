@@ -10,6 +10,12 @@ In this engaged learning course, students will study transgender literature and 
   
 The class format will combine discussions of the readings in transgender history and literature, with training in and work on mark-up languages for the digital portion of the course. All engaged learners are expected to present at the Undergraduate Research and Engagement symposium (April 13th), and will present their projects to the class during the last two weeks of the term. Core-specific objectives for this class include “gaining a broader understanding and appreciation of intellectual/cultural activity (including literature),” and (2) “gaining knowledge of or experience in discipline-specific language, research ethics, skills in research methodologies, and important scholarship” (University Core Curriculum).  
   
+# Important Course Documents  
+[course guidelines](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/ENGL283E_CaughieCourseGuidelines.pdf)  
+[guide to reading _Man Into Woman_ - Part 1](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/GuideToReading_MIW_pt1.pdf)  
+[guide to reading _Man Into Woman_ - Part 2](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/GuideToReading_MIW_pt2.pdf)  
+[_Man Into Woman_ American Edition chapter outline](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/ChapterOutline_MIW.pdf)  
+  
 # Required Readings  
 ## *In February...*      
 Pamela L. Caughie, Emily Datskou & Rebecca Parker (2018) “Storm clouds on the horizon: feminist ontologies and the problem of gender,” _Feminist Modernist Studies_, 1:3, 230-242, [DOI: 10.1080/24692921.2018.1505819](https://doi.org/10.1080/24692921.2018.1505819)   
