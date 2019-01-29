@@ -16,7 +16,8 @@ Here is the link to our GitHub Repository - http://bit.ly/ELEarners. Each of you
 6. Navigate to our class repository - http://bit.ly/ELEarners  
 7. Click on “watch” (in the upper right-hand corner of our class repository) in order for an email to be sent to you any time anyone updates something in our GitHub repository.   
 8. Click on “star” (also in the upper right-hand corner) so our class repository appears on your main GitHub dashboard/newsfeed.    
-9. Accept invitation from me to collaborate either via GitHub or your email.   
+  
+_After our first class meeting, I will invite each engaged learner to be a "collaborator" on this repository. You will need to accept the invitation via GitHub by the second week of class._   
   
 # _Next Steps..._  
 [Install oXygen](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Installing-Oxygen)   
