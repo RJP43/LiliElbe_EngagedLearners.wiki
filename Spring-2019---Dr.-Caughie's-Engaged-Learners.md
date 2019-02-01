@@ -10,11 +10,11 @@ Tatjana -  - she/her/hers
 Jackie - [@JackieAlfarah](https://github.com/JackieAlfarah) - she/her/hers   
 Adeline -  - they/them    
 Kate - [@katebarrettmurphy](https://github.com/katebarrettmurphy) - she/her/hers     
-Cristiana -  - she/her/hers   
+Cristiana - [@bcristiana](https://github.com/bcristiana) - she/her/hers   
 Elle -  - she/her/hers   
 Grace -  - she/her/hers   
 Aliana -  - she/her/hers   
-Jocquin (spelling?) -  - he/him/his     
+Joaquin - [@joaquindavalosponce](https://github.com/joaquindavalosponce) - he/him/his     
 Katie -  - she/her/hers     
 Scholastique -  - she/her/hers     
 Sophie -  - she/her/hers   
