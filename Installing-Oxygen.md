@@ -10,7 +10,10 @@ Please download and install, on your personal computers, the [oXygen XML Editor]
   
 3. When you've installed the software, you'll likely see that you have three new icons on your desktop: one for oXygen Editor, one for Author, and one for Developer. We will be working with the **oXygen Editor**.   
 
-4. The final step is registering your copy of oXygen. oXygen gives any user a free 30-day trial period with the software, but we are working on obtaining from the developers a special extended license key that will hold for ___ days. **We will register oXygen together on the first day of class.**
+4. The final step is registering your copy of oXygen. oXygen gives any user a free 30-day trial period with the software, but we owe a special thanks to [SyncroSoft](http://www.sync.ro) for generously
+contributing complimentary extended [oXygen XML
+editor](http://www.oxygenxml.com) 90- day trial licenses for the use of our
+Engaged Learning course. **We will register oXygen together on the first day of class.**
 
 # Complete In-Class on February 5th: 
 1. Go into the oXygen Editor, and on the top file menu, find `Help` > `Register`.   
