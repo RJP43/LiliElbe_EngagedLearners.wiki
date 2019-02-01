@@ -2,5 +2,4 @@
 2. [Schematizing XML: TEI and Project Constraints](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Schematizing-XML:-TEI-and-Project-Constraints)   
 3. [Capturing Document Metadata in `<teiHeader>`](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Capturing-Document-Metadata)  
 4. [Capturing Project Metadata in `<teiHeader>`](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Capturing-Project-Metadata)
-5. [Proofing XML with XPath and XSLT](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Proofing-XML-with-XPath-and-XSLT)  
-6. [Proofing HTML with Hypothes.is and our XML knowledge](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Proofing-HTML)   
+5. [Proofing HTML with Hypothes.is and our XML knowledge](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Proofing-HTML)   
