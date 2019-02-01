@@ -12,7 +12,7 @@ Please download and install, on your personal computers, the [oXygen XML Editor]
 
 4. The final step is registering your copy of oXygen. oXygen gives any user a free 30-day trial period with the software, but we owe a special thanks to [SyncroSoft](http://www.sync.ro) for generously
 contributing complimentary extended [oXygen XML
-editor](http://www.oxygenxml.com) 90- day trial licenses for the use of our
+editor](http://www.oxygenxml.com) 90-day trial licenses for the use of our
 Engaged Learning course. **We will register oXygen together on the first day of class.**
 
 # Complete In-Class on February 5th: 
