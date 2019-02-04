@@ -3,12 +3,12 @@ Rebecca / Miss Parker - rparker3 (at) luc (dot) edu - [@RJP43](https://github.co
 Dr. Caughie - pcaughi (at) luc (dot) edu - she/her/hers      
    
 **Experienced Learners**  
-Zanabe -  - she/her/hers    
+Zanabe - [@zothman](https://github.com/zothman) - she/her/hers    
 Tatjana -  - she/her/hers     
    
 **Students**   
 Jackie - [@JackieAlfarah](https://github.com/JackieAlfarah) - she/her/hers   
-Adeline -  - they/them    
+Adeline - [@Dadelinee](https://github.com/Dadelinee) - they/them    
 Kate - [@katebarrettmurphy](https://github.com/katebarrettmurphy) - she/her/hers     
 Cristiana - [@bcristiana](https://github.com/bcristiana) - she/her/hers   
 Elle -  - she/her/hers   
@@ -33,3 +33,6 @@ Jade -  - she/her/hers
 Tina -  - she/her/hers   
 Anais -  - she/her/hers   
 Ran -  - she/her/hers    
+  
+**Guest Learners**
+Kristen - [@kejcat](https://github.com/kejcat) - she/her/hers
