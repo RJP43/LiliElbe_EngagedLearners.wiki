@@ -1,4 +1,4 @@
-**Instructors:**  
+**Instructors**  
 Rebecca / Miss Parker - rparker3 (at) luc (dot) edu - [@RJP43](https://github.com/RJP43) - she/her/hers  
 Dr. Caughie - pcaughi (at) luc (dot) edu - she/her/hers      
    
@@ -34,5 +34,5 @@ Tina -  - she/her/hers
 Anais -  - she/her/hers   
 Ran -  - she/her/hers    
   
-**Guest Learners**
+**Guest Learners**    
 Kristen - [@kejcat](https://github.com/kejcat) - she/her/hers
