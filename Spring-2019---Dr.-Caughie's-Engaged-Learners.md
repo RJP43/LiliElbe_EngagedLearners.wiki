@@ -26,7 +26,7 @@ Bennet -  - he/him/his
 Eleni -  - she/her/hers       
 Danica - [@dpedz](https://github.com/dpedz) - she/her/hers     
 Wagme -  - he/him/his      
-Samantha -  - she/her/hers   
+Samantha - [@Samantha9899](https://github.com/Samantha9899) - she/her/hers   
 Nichole -  - she/her/hers   
 Katherine -  - she/her/hers   
 Jade -  - she/her/hers    
