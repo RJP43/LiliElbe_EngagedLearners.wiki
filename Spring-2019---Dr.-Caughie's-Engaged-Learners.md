@@ -29,7 +29,7 @@ Wagme -  - he/him/his
 Samantha - [@Samantha9899](https://github.com/Samantha9899) - she/her/hers   
 Nichole -  - she/her/hers   
 Katherine - [@kschoen3](https://github.com/kschoen3) - she/her/hers   
-Jade -  - she/her/hers    
+Jade - [@jsteele1](https://github.com/jsteele1) - she/her/hers    
 Tina -  - she/her/hers   
 Anais -  - she/her/hers   
 Ran - [@Bossa12](https://github.com/Bossa12) - she/her/hers    
