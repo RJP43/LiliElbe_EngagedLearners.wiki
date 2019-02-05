@@ -18,7 +18,7 @@ Joaquin - [@joaquindavalosponce](https://github.com/joaquindavalosponce) - he/hi
 Katie - [@Katiegriggs24](https://github.com/Katiegriggs24) - she/her/hers     
 Schola - [@schola0208](https://github.com/schola0208) - she/her/hers     
 Sophie -  - she/her/hers   
-Kat -  - she/her/hers   
+Kat - [@kklimek1](https://github.com/kklimek1) - she/her/hers   
 Elizabeth -  - she/her/hers   
 Amanda -  - she/her/hers   
 Audrey -  - she/her/hers  
@@ -32,7 +32,7 @@ Katherine - [@kschoen3](https://github.com/kschoen3) - she/her/hers
 Jade -  - she/her/hers    
 Tina -  - she/her/hers   
 Anais -  - she/her/hers   
-Ran -  - she/her/hers    
+Ran - [@Bossa12](https://github.com/Bossa12) - she/her/hers    
   
 **Guest Learners**    
 Kristen - [@kejcat](https://github.com/kejcat) - she/her/hers
