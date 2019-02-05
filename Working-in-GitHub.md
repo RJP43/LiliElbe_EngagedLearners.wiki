@@ -41,19 +41,28 @@ There are two ways learners can contribute content to this repository: uploading
   
 ### Uploading with Git at Command Line  
 **Gitting Set Up**
-1. Downloading Git Shell: Git is available for download on all three of these platforms: Linux, Mac, and Windows. To download Git on your local machine follow the instructions available on [git-scm.com](https://git-scm.com/). Since platform downloads differ we are not going to go through a step-by-step installation process.  
-**Please note our suggested settings for a Windows installation are as follows: When the download asks about Adjusting your PATH environment, we recommend selecting Use Git Bash only as it provides an unmodified PATH. If the download asks about Configuring the line ending conversations, we recommend choosing the option to Checkout Windows-style, commit Unix-style line endings. For ALL other settings choose the default selection. Once the installation is complete you will be asked if you want a desktop shortcut for Git Bash; make sure the box to create this shortcut is checked.**     
+1. Downloading Git Shell: Git is available for download on all three of these platforms: Linux, Mac, and Windows. To download Git on your local machine follow the instructions available on [git-scm.com](https://git-scm.com/). Since platform downloads differ we are not going to go through a step-by-step installation process. *Please note our suggested settings for a Windows installation are as follows: When the download asks about Adjusting your PATH environment, we recommend selecting Use Git Bash only as it provides an unmodified PATH. If the download asks about Configuring the line ending conversations, we recommend choosing the option to Checkout Windows-style, commit Unix-style line endings. For ALL other settings choose the default selection. Once the installation is complete you will be asked if you want a desktop shortcut for Git Bash; make sure the box to create this shortcut is checked.*     
 2. Navigating Git: On a Windows installation you will be using the Git Bash command shell and on a Mac installation, you will be using Terminal. The key to working with Git is always knowing where to find your files in the Finder (on Mac) / File Explorer (on Windows) and in the Terminal/Git Bash Shell. So you need to save in a place where you can easily see your files. In your Finder/File Explorer, make yourself a GitHub directory that lives inside Documents (or on your desktop if that is a more logical place for you). Inside the GitHub directory, you will clone each of your project repositories. In the Terminal/Git Bash Shell, you can navigate to your GitHub directory from the computer's root by typing: `cd Documents/GitHub/` if stored in documents or `cd Desktop/GitHub/` if stored on your desktop cd means "change directories" and in the above command you are stepping down into Documents (or Desktop) and into the GitHub folder. Use `ls` to list out the contents of the directory you have stepped down into.  
 3. Configuring Git: When you first use your command shell you will need to configure Git to recognize your local computer as a correspondent to your remote GitHub account. Use the following commands to configure your local Git installation (these commands can be done in Terminal/Git Bash Shell without needing to specify a directory):  
 `git config --global user.name "YOUR NAME"`   
 `git config --global user.email "YOUR EMAIL ADDRESS"`  
-Be sure to use the same email address you used when signing up for your GitHub account. This will add your name and email to a file named .gitconfig in your home directory. To verify that you entered your information correctly use the command:  
+*Be sure to use the same email address you used when signing up for your GitHub account. This will add your name and email to a file named .gitconfig in your home directory.* To verify that you entered your information correctly use the command:  
 `git config --list.`  
-4. Cloning our Repo: You only have to clone a project once, when you first begin to work on it. Cloning is the copying of a project already in existence on the GitHub server to your local computer so that you can begin to work on it. To clone a repo you use one easy command: `git clone`. After git clone you copy the URL of the repo you wish to clone. In terminal/git bash navigate using `cd` to your main GitHub folder. Then type the following:  
+4. Cloning our Repo: You only have to clone a project once, when you first begin to work on it. Cloning is the copying of a project already in existence on the GitHub server to your local computer so that you can begin to work on it. To clone a repo you use one easy command: `git clone`. After git clone you copy the URL of the repo you wish to clone. In terminal/git bash navigate to your main GitHub folder using `cd`. Then type the following:  
 `git clone https://github.com/RJP43/LiliElbe_EngagedLearners.git`  
 Now if you use the command `ls` you should see a new folder called "LiliElbe_EngagedLearners"  
+  
 **Committing via Command Line**  
-
+*Please see our detailed walk-through here - [Git_BasicCommands.md](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/Git_BasicCommands.md)*  
+1. Open terminal / command line shell
+2. Navigate to repo.
+3. `git pull`
+4. Make changes.
+5. `git status` -- list of changes should be red
+6. `git add -A` OR `git add .`
+7. `git status` -- list of changes should be green
+8. `git commit -m "message here"`
+9. `git push`
      
 ## Using our Projects Board  
 *coming soon*  
