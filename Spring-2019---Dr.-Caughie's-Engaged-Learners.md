@@ -13,10 +13,10 @@ Kate - [@katebarrettmurphy](https://github.com/katebarrettmurphy) - she/her/hers
 Cristiana - [@bcristiana](https://github.com/bcristiana) - she/her/hers   
 Elle -  - she/her/hers   
 Grace -  - she/her/hers   
-Aliana -  - she/her/hers   
+Aliana - [@alicapati](https://github.com/alicapati) - she/her/hers   
 Joaquin - [@joaquindavalosponce](https://github.com/joaquindavalosponce) - he/him/his     
-Katie -  - she/her/hers     
-Scholastique -  - she/her/hers     
+Katie - [@Katiegriggs24](https://github.com/Katiegriggs24) - she/her/hers     
+Schola - [@schola0208](https://github.com/schola0208) - she/her/hers     
 Sophie -  - she/her/hers   
 Kat -  - she/her/hers   
 Elizabeth -  - she/her/hers   
@@ -28,7 +28,7 @@ Danica - [@dpedz](https://github.com/dpedz) - she/her/hers
 Wagme -  - he/him/his      
 Samantha - [@Samantha9899](https://github.com/Samantha9899) - she/her/hers   
 Nichole -  - she/her/hers   
-Katherine -  - she/her/hers   
+Katherine - [@kschoen3](https://github.com/kschoen3) - she/her/hers   
 Jade -  - she/her/hers    
 Tina -  - she/her/hers   
 Anais -  - she/her/hers   
