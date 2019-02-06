@@ -4,7 +4,7 @@ Dr. Caughie - pcaughi (at) luc (dot) edu - [@profPLC](https://github.com/ProfPLC
    
 **Experienced Learners**  
 Zanabe - [@zothman](https://github.com/zothman) - she/her/hers    
-Tatjana -  - she/her/hers     
+Tatjana - [@tatjanawj](https://github.com/tatjanawj) - she/her/hers     
    
 **Students**   
 Jackie - [@JackieAlfarah](https://github.com/JackieAlfarah) - she/her/hers   
