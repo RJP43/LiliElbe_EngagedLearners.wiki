@@ -11,7 +11,7 @@ Jackie - [@JackieAlfarah](https://github.com/JackieAlfarah) - she/her/hers
 Adeline - [@Dadelinee](https://github.com/Dadelinee) - they/them    
 Kate - [@katebarrettmurphy](https://github.com/katebarrettmurphy) - she/her/hers     
 Cristiana - [@bcristiana](https://github.com/bcristiana) - she/her/hers   
-Elle -  - she/her/hers   
+Elle - [ElleBromer](@https://github.com/ElleBromer) - she/her/hers   
 Grace -  - she/her/hers   
 Aliana - [@alicapati](https://github.com/alicapati) - she/her/hers   
 Joaquin - [@joaquindavalosponce](https://github.com/joaquindavalosponce) - he/him/his     
