@@ -13,7 +13,7 @@ The issues board is where we expect the most interaction between learners. While
 2. Like most social media sites, GitHub allows you to **mention and notify someone by placing the `@` symbol before the users handle**. Please refer to our [list of Engaged Learners and their pronouns](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Spring-2019---Dr.-Caughie's-Engaged-Learners) to grab fellow repo. collaborators' handles if you wish to "ping" someone in particular or simply copy the text below and paste it in your issue to notify the entire class:
 
 `@RJP43 @profPLC @zothman @JackieAlfarah @Dadelinee @katebarrettmurphy @bcristiana @ElleBromer @alicapati @joaquindavalosponce @Katiegriggs24 @schola0208 @skarrow @kklimek1 @amccann2 @elenipamboukis @dpedz @wravindran @Samantha9899 @nroyce @kschoen3 @jsteele1 @Bossa12 @kejcat`  
-*22/30 of our community handles - more handles coming soon - see full list linked above*      
+*24/30 of our community handles - more handles coming soon - see full list linked above*      
    
 ## Uploading Troublesome or Example Code  
 There are two ways learners can contribute content to this repository: uploading directly on Github or using Git at the command line.  While uploading directly thru GitHub is convenient, contributing content in this way is limiting for the uploader. The two ways to upload are described below.  
