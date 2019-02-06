@@ -25,7 +25,7 @@ Audrey - [@amccann2](https://github.com/amccann2) - she/her/hers
 Bennet -  - he/him/his    
 Eleni - [@elenipamboukis](https://github.com/elenipamboukis) - she/her/hers       
 Danica - [@dpedz](https://github.com/dpedz) - she/her/hers     
-Wagme -  - he/him/his      
+Wagme - [@wravindran](https://github.com/wravindran) - he/him/his      
 Samantha - [@Samantha9899](https://github.com/Samantha9899) - she/her/hers   
 Nichole - [@nroyce](https://github.com/nroyce) - she/her/hers   
 Katherine - [@kschoen3](https://github.com/kschoen3) - she/her/hers   
