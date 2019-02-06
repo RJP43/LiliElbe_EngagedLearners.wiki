@@ -17,17 +17,17 @@ Aliana - [@alicapati](https://github.com/alicapati) - she/her/hers
 Joaquin - [@joaquindavalosponce](https://github.com/joaquindavalosponce) - he/him/his     
 Katie - [@Katiegriggs24](https://github.com/Katiegriggs24) - she/her/hers     
 Schola - [@schola0208](https://github.com/schola0208) - she/her/hers     
-Sophie -  - she/her/hers   
+Sophie - [@skarrow](https://github.com/skarrow) - she/her/hers   
 Kat - [@kklimek1](https://github.com/kklimek1) - she/her/hers   
 Elizabeth -  - she/her/hers   
 Amanda -  - she/her/hers   
-Audrey -  - she/her/hers  
+Audrey - [@amccann2](https://github.com/amccann2) - she/her/hers  
 Bennet -  - he/him/his    
 Eleni - [@elenipamboukis](https://github.com/elenipamboukis) - she/her/hers       
 Danica - [@dpedz](https://github.com/dpedz) - she/her/hers     
 Wagme -  - he/him/his      
 Samantha - [@Samantha9899](https://github.com/Samantha9899) - she/her/hers   
-Nichole -  - she/her/hers   
+Nichole - [@nroyce](https://github.com/nroyce) - she/her/hers   
 Katherine - [@kschoen3](https://github.com/kschoen3) - she/her/hers   
 Jade - [@jsteele1](https://github.com/jsteele1) - she/her/hers    
 Tina -  - she/her/hers   
