@@ -5,7 +5,9 @@ Please complete [this survey](https://docs.google.com/forms/d/e/1FAIpQLScgWxgLPN
    
 # Getting Started with GitHub  
   
-Here is the quick, shareable link to our GitHub Repository - http://bit.ly/ELEarners. Each of Learner is tasked with creating a GitHub account within our first week of February class meetings. GitHub Guides - [https://guides.github.com](https://guides.github.com) - is a great resource for learning more about using GitHub. Learners are encouraged to engage with the tutorials there prior to our February class meetings.  Please reach out with any questions - rparker3 (at) luc (dot) edu!   
+Here is the quick, shareable link to our GitHub Repository - http://bit.ly/ELEarners.   
+  
+Each Learner is tasked with creating a GitHub account within our first week of February class meetings. GitHub Guides - [https://guides.github.com](https://guides.github.com) - is a great resource for learning more about using GitHub. Learners are encouraged to engage with the tutorials there prior to our February class meetings.  Please reach out with any questions - rparker3 (at) luc (dot) edu!   
   
 ## Steps to Creating an Account      
   
