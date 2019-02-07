@@ -29,7 +29,7 @@ Learners can contribute content to this repository beyond creating engaged issue
 1. On GitHub, navigate to the main page of the repository.  
 2. In your repository, browse to the folder where you want to create a file.  
 3. Above the file list, click "Create new file".  
-4. In the file name field, type the file name (avoiding spaces, periods, and special characters) immediately followed by the file extension (`.txt` for plain text, `.md` for markdown, or `.xml` for XML and TEI XML.) To create subdirectories, type the `/` directory separator. *,We ask that learners to include their Loyola usernames in the filename.** This will assist the instructors during grading.   
+4. In the file name field, type the file name (avoiding spaces, periods, and special characters) immediately followed by the file extension (`.txt` for plain text, `.md` for markdown, or `.xml` for XML and TEI XML.) To create subdirectories, type the `/` directory separator. **We ask learners to include your Loyola usernames in your filenames.** This will assist the instructors during grading.   
 5. On the "Edit new file tab", add content to the file.  
 6. To review the new content, click "Preview".  
 7. At the bottom of the page, type a short, **meaningful** commit message that describes the change you made to the file. 
