@@ -6,7 +6,7 @@ Dr. Caughie - pcaughi (at) luc (dot) edu - [@profPLC](https://github.com/ProfPLC
 Zanabe - [@zothman](https://github.com/zothman) - she/her/hers    
 Tatjana - [@tatjanawj](https://github.com/tatjanawj) - she/her/hers     
    
-**Students**   
+**Engaged Learners**   
 Jackie - [@JackieAlfarah](https://github.com/JackieAlfarah) - she/her/hers   
 Adeline - [@Dadelinee](https://github.com/Dadelinee) - they/them    
 Kate - [@katebarrettmurphy](https://github.com/katebarrettmurphy) - she/her/hers     
