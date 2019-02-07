@@ -30,7 +30,7 @@ Learners can contribute content to this repository beyond creating engaged issue
 6. To review the new content, click "Preview".  
 7. At the bottom of the page, type a short, **meaningful** commit message that describes the change you made to the file. 
  
-8. Below the commit message fields, the default is to add your commit to the current branch. If you're not on the current branch (master), you should select the master branch. _Please note you will have had to complete the steps of emailing me, at rparker3 (at) luc (dot) edu, verifying your email and then accepting a collaborator invitation to upload directly in the master branch. If you have not completed these steps you will be brought through a process called a pull request (see example [here]()) and your file will not be available until someone else in the class who has accepted their collaborator role merges your request._   
+8. Below the commit message fields, the default is to add your commit to the current branch. If you're not on the current branch (master), you should select the master branch. _Please note you will have had to complete the steps of emailing me, at rparker3 (at) luc (dot) edu, verifying your email and then accepting a collaborator invitation to upload directly in the master branch. If you have not completed these steps you will be brought through a process called a pull request (see example [here](https://github.com/RJP43/LiliElbe_EngagedLearners/pulls?utf8=✓&q=is%3Apr)) and your file will not be available until someone else in the class who has accepted their collaborator role merges your request._   
 9. Commit your file to the repository by clicking "Propose new file".  
   
 **[Adding an existing file directly on GitHub](https://help.github.com/articles/adding-a-file-to-a-repository/)**    
@@ -39,7 +39,7 @@ Learners can contribute content to this repository beyond creating engaged issue
 3. Above the file list, click "Upload files".  
 4. Drag and drop the file or folder you'd like to upload to your repository onto the file tree.  
 5. At the bottom of the page, type a short, **meaningful** commit message.  
-6. Below the commit message fields, the default is to add your commit to the current branch. If you're not on the current branch (master), you should select the master branch.  _Please note you will have had to complete the steps of emailing me, at rparker3 (at) luc (dot) edu, verifying your email and then accepting a collaborator invitation to upload directly in the master branch. If you have not completed these steps you will be brought through a process called a pull request (see example [here]()) and your file will not be available until someone else in the class who has accepted their collaborator role merges your request._  
+6. Below the commit message fields, the default is to add your commit to the current branch. If you're not on the current branch (master), you should select the master branch.  _Please note you will have had to complete the steps of emailing me, at rparker3 (at) luc (dot) edu, verifying your email and then accepting a collaborator invitation to upload directly in the master branch. If you have not completed these steps you will be brought through a process called a pull request (see example [here](https://github.com/RJP43/LiliElbe_EngagedLearners/pulls?utf8=✓&q=is%3Apr)) and your file will not be available until someone else in the class who has accepted their collaborator role merges your request._  
 7. Click Commit changes.  
   
 ### Uploading with Git at Command Line  
