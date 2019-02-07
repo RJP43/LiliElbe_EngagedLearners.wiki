@@ -15,11 +15,11 @@ XML stands for e**X**tensible **M**arkup **L**anguage, and it’s a standard sys
 * An **element** is the starting tag, the ending tag, and everything in between. This can include text and/or other elements. Here is an example of nested elements: `<person handle="RJP43" pronoun="she">Rebecca <surname>Parker</surname></person>`. When we talk about an element, we’re referring to the whole thing. The element name refers to the text written inside of the start and end tags.  
   
 * An **attribute** is a name-value pair inside the start tag of an element. Elements can include something called attributes—an additional markup that gives supplementary information about an element (attributes are sort of like adjectives, or descriptive modifiers). They consist of an _attribute name_ and an _attribute value_.   
-  
-In special cases, XML elements can actually have no content at all! These are called _self-closing elements_ and they have a special syntax so that they open and close inside a single tag.  
     
 ## [This is a self-closing element:](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/selfClosing_element.jpg)  
 ![image of example self-closing element; <lb n="1251"/>](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/selfClosing_element.jpg)  
+In special cases, XML elements can actually have no content at all! These are called _self-closing elements_ and they have a special syntax so that they open and close inside a single tag.  
+  
 * Don't contain text or any other elements.  
    
 * Consist of a single tag - *smush* the start and end tag together.  
