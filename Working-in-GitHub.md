@@ -6,7 +6,7 @@ Since we are working in a collaborative digital space **please be careful not to
 Because every student is added as a direct collaborator of this repository you all have the ability to delete/change any part of this repository including these wiki pages; therefore, **it is extremely important that you are navigating this space in a careful manner so as to not delete or change any of my instructions, lessons, or exercises**.   
     
 # Course Workflow    
-On the first day of class, we will add each of you as collaborators on this repository. Please note that you will be removed as collaborators at the end of the semester to prevent accidental editing; however, _**your time as a collaborator on this project will forever exist in this repository's history and the repository will remain public**_. We have structured this course so students interacting with the course materials and exercises can visit the repository merely as a course website/resource or as social encoding community.  
+In the first week of class, we will add each of you as collaborators on this repository. Please note that you will be removed as collaborators at the end of the semester to prevent accidental editing; however, _**your time as a collaborator on this project will forever exist in this repository's history and the repository will remain public**_. We have structured this course so students interacting with the course materials and exercises can visit the repository merely as a course website/resource or as social encoding community.  
 ## Using our Issues Board    
 The issues board is where we expect the most interaction between learners. While the board hosts our specific discussion threads for take-home and in-class exercises on weeks 3 & 4, it is also a place for learners to come with assignment questions and to request course and project assistance. _**Think of this space as a community discussion thread.**_    
 1. When creating a new issue be sure to **assign the issue a label from our [list of labels](https://github.com/RJP43/LiliElbe_EngagedLearners/labels)**. Labels help us keep the issues board organized.
@@ -15,28 +15,28 @@ The issues board is where we expect the most interaction between learners. While
 `@RJP43 @profPLC @zothman @tatjanawj @JackieAlfarah @Dadelinee @katebarrettmurphy @bcristiana @ElleBromer @alicapati @joaquindavalosponce @Katiegriggs24 @schola0208 @skarrow @kklimek1 @amccann2 @elenipamboukis @dpedz @wravindran @Samantha9899 @nroyce @kschoen3 @jsteele1 @Bossa12 @kejcat`  
 *25/30 of our community handles - more handles coming soon - see full list linked above*      
    
-## Uploading Troublesome or Example Code  
-There are two ways learners can contribute content to this repository: uploading directly on Github or using Git at the command line.  While uploading directly thru GitHub is convenient, contributing content in this way is limiting for the uploader. The two ways to upload are described below.  
+## Uploading to the [SANDBOX]()
+Learners can contribute content to this repository beyond creating engaged issues-board disscussions by uploading directly on the Github interface or by using Git at the command line on your computer. While uploading directly thru GitHub is convenient, contributing content in this way is limiting for the uploader compared to the options that become available when a learner is willing to commit a bit further.   
 ### Uploading directly on GitHub  
 **[Creating a new file directly on GitHub](https://help.github.com/articles/creating-new-files/)**  
 1. On GitHub, navigate to the main page of the repository.  
 2. In your repository, browse to the folder where you want to create a file.  
-3. Above the file list, click Create new file.  
-4. In the file name field, type the name and extension for the file. To create subdirectories, type the / directory separator.  
-5. On the Edit new file tab, add content to the file.  
-6. To review the new content, click Preview.  
-7. At the bottom of the page, type a short, meaningful commit message that describes the change you made to the file. 
+3. Above the file list, click "Create new file".  
+4. In the file name field, type the file name (avoiding spaces, periods, and special characters) immediately followed by the file extension (`.txt` for plain text, `.md` for markdown, or `.xml` for XML and TEI XML.) To create subdirectories, type the `/` directory separator.  
+5. On the "Edit new file tab", add content to the file.  
+6. To review the new content, click "Preview".  
+7. At the bottom of the page, type a short, **meaningful** commit message that describes the change you made to the file. 
  
-8. Below the commit message fields, the default is to add your commit to the current branch. If you're not on the current branch (master), you should select the master branch.   
-9. Commit your file to the repository by clicking Propose new file.  
+8. Below the commit message fields, the default is to add your commit to the current branch. If you're not on the current branch (master), you should select the master branch. _Please note you will have had to complete the steps of emailing me, at rparker3 (at) luc (dot) edu, verifying your email and then accepting a collaborator invitation to upload directly in the master branch. If you have not completed these steps you will be brought through a process called a pull request (see example [here]()) and your file will not be available until someone else in the class who has accepted their collaborator role merges your request._   
+9. Commit your file to the repository by clicking "Propose new file".  
   
 **[Adding an existing file directly on GitHub](https://help.github.com/articles/adding-a-file-to-a-repository/)**    
 1. On GitHub, navigate to the main page of the repository.  
 2. In your repository, browse to the folder where you want to create a file.  
-3. Above the file list, click Upload files.  
+3. Above the file list, click "Upload files".  
 4. Drag and drop the file or folder you'd like to upload to your repository onto the file tree.  
-5. At the bottom of the page, type a short, meaningful commit message that describes the change you made to the file.  
-6. Below the commit message fields, the default is to add your commit to the current branch. If you're not on the current branch (master), you should select the master branch.  
+5. At the bottom of the page, type a short, **meaningful** commit message.  
+6. Below the commit message fields, the default is to add your commit to the current branch. If you're not on the current branch (master), you should select the master branch.  _Please note you will have had to complete the steps of emailing me, at rparker3 (at) luc (dot) edu, verifying your email and then accepting a collaborator invitation to upload directly in the master branch. If you have not completed these steps you will be brought through a process called a pull request (see example [here]()) and your file will not be available until someone else in the class who has accepted their collaborator role merges your request._  
 7. Click Commit changes.  
   
 ### Uploading with Git at Command Line  
