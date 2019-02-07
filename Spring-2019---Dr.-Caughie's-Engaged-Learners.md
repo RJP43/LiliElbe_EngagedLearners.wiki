@@ -20,7 +20,7 @@ Schola - [@schola0208](https://github.com/schola0208) - she/her/hers
 Sophie - [@skarrow](https://github.com/skarrow) - she/her/hers   
 Kat - [@kklimek1](https://github.com/kklimek1) - she/her/hers   
 Elizabeth -  - she/her/hers   
-Amanda -  - she/her/hers   
+Amanda - [@amandallopez](https://github.com/amandallopez) - she/her/hers   
 Audrey - [@amccann2](https://github.com/amccann2) - she/her/hers  
 Bennet -  - he/him/his    
 Eleni - [@elenipamboukis](https://github.com/elenipamboukis) - she/her/hers       
