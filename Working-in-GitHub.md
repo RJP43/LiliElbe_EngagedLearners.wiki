@@ -70,9 +70,9 @@ Now if you use the command `ls` you should see a new folder called "LiliElbe_Eng
 7. `git status` -- list of changes should be green
 8. `git commit -m "message here"`
 9. `git push`
-     
-## Using our Projects Board  
-*coming soon*  
-   
+       
 # Project Team Workflow  
+*coming soon*  
+  
+## Using our Projects Board  
 *coming soon*
