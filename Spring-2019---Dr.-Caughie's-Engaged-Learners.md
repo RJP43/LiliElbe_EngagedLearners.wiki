@@ -22,7 +22,7 @@ Kat - [@kklimek1](https://github.com/kklimek1) - she/her/hers
 Elizabeth - [@ekupchella](https://github.com/ekupchella) - she/her/hers   
 Amanda - [@amandallopez](https://github.com/amandallopez) - she/her/hers   
 Audrey - [@amccann2](https://github.com/amccann2) - she/her/hers  
-Bennet -  - he/him/his    
+Bennet - [@BMiller10](https://github.com/BMiller10) - he/him/his    
 Eleni - [@elenipamboukis](https://github.com/elenipamboukis) - she/her/hers       
 Danica - [@dpedz](https://github.com/dpedz) - she/her/hers     
 Wagme - [@wravindran](https://github.com/wravindran) - he/him/his      
