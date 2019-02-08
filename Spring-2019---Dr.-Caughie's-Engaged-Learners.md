@@ -19,7 +19,7 @@ Katie - [@Katiegriggs24](https://github.com/Katiegriggs24) - she/her/hers
 Schola - [@schola0208](https://github.com/schola0208) - she/her/hers     
 Sophie - [@skarrow](https://github.com/skarrow) - she/her/hers   
 Kat - [@kklimek1](https://github.com/kklimek1) - she/her/hers   
-Elizabeth -  - she/her/hers   
+Elizabeth - [@ekupchella](https://github.com/ekupchella) - she/her/hers   
 Amanda - [@amandallopez](https://github.com/amandallopez) - she/her/hers   
 Audrey - [@amccann2](https://github.com/amccann2) - she/her/hers  
 Bennet -  - he/him/his    
@@ -30,8 +30,8 @@ Samantha - [@Samantha9899](https://github.com/Samantha9899) - she/her/hers
 Nichole - [@nroyce](https://github.com/nroyce) - she/her/hers   
 Katherine - [@kschoen3](https://github.com/kschoen3) - she/her/hers   
 Jade - [@jsteele1](https://github.com/jsteele1) - she/her/hers    
-Tina -  - she/her/hers   
-Anais -  - she/her/hers   
+Tina - [@tinatiehen](https://github.com/tinatiehen) - she/her/hers   
+Anais - [@anais-turiello](https://github.com/anais-turiello) - she/her/hers   
 Ran - [@Bossa12](https://github.com/Bossa12) - she/her/hers    
   
 **Guest Learners**    
