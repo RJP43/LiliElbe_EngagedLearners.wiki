@@ -23,6 +23,10 @@ To successfully validate your document against the TEI schema, you must have the
 `<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
 	schematypens="http://purl.oclc.org/dsdl/schematron"?>`  
   
+Additionally, your root XML element must be `<TEI>` and contain the TEI namespace as an attribute value. Your root element should look like this:  
+  
+`<TEI xmlns="http://www.tei-c.org/ns/1.0">`
+  
 If your document fails its schema validation, the square in the upper left corner turns red *(just as it does for a formedness error)*, only you’ll see a different error message for failing a validity check. To be sure you’re running a validity check, select the icon that looks like a red check-mark on a piece of paper, and `<oXygen/>` will run a fresh validation check. *(The keyboard shortcut in Windows for running a validation check is Ctrl+Shift+v, and on a Mac the shortcut is Cmd+Shift+v.)*
 
 
