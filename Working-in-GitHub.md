@@ -8,7 +8,7 @@ Because every student is added as a direct collaborator of this repository you a
 # Course Workflow    
 In the first week of class, we will add each of you as collaborators on this repository. Please note that you will be removed as collaborators at the end of the semester to prevent accidental editing; however, _**your time as a collaborator on this project will forever exist in this repository's history and the repository will remain public**_. We have structured this course so students interacting with the course materials and exercises can visit the repository merely as a course website/resource or commit to engaging in our social encoding community.  
   
-*To download a file without cloning or pulling in changes locally, navigate to the file on GitHub and on the right side near the top of the file's content click the button that gives you the "Raw" view of the file. From there you can copy and paste or right click and save.*  
+*To download a file, navigate to the file on GitHub and on the right side near the top of the file's content click the button that gives you the "Raw" view of the file. From there you can copy and paste or right click and save.*  
    
 ## Using our Issues Board    
 The issues board is where we expect the most interaction between learners. While the board hosts our specific discussion threads for take-home and in-class exercises on weeks 3 & 4, it is also a place for learners to come with assignment questions and to request course and project assistance. _**Think of this space as a community discussion thread.**_    
@@ -68,10 +68,4 @@ Now if you use the command `ls` you should see a new folder called "LiliElbe_Eng
 6. `git add -A` OR `git add .`
 7. `git status` -- list of changes should be green
 8. `git commit -m "message here"`
-9. `git push`
-       
-# Project Team Workflow  
-*coming soon*  
-  
-## Using our Projects Board  
-*coming soon*
+9. `git push`  
