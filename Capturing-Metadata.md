@@ -64,13 +64,13 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
             <sponsor>Danish Arts Foundation</sponsor>
          </titleStmt>
          <publicationStmt>
-            <distributor>Ernst Harthern Archives, Arbetarrörelsens Arkiv och Bibliotek (Swedish Labour Movement’s Archives and Library)</distributor>
+            <distributor><!-- name of archive --></distributor>
             <address>
-               <placeName>Huddinge, Sweden</placeName>
+               <placeName><!-- city, country of archive--></placeName>
             </address>
          </publicationStmt>
          <sourceDesc>
-            <p>Information about the source</p>
+            <p/>
          </sourceDesc>
       </fileDesc>
   </teiHeader>
