@@ -19,15 +19,17 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
                <persName ref="plc">Pamela Caughie</persName>
             </respStmt>
             <respStmt>
-               <resp>Images prepared by</resp>
+               <resp>Images prepared from <date>August to December, 2018</date> by</resp>
                <persName ref="mg">Matthew Gallagher</persName>
             </respStmt>
             <respStmt>
-               <resp>Transcription completed from <date><!-- month --> to <!--month-->, <!-- year --></date> by</resp>
+               <resp>Transcription completed from <date><!-- month --> to <!--month-->,
+                     <!-- year --></date> by</resp>
                <persName><!-- Name of Translator --></persName>
             </respStmt>
             <respStmt>
-               <resp>Translation completed from <date><!-- month --> to <!--month-->, <!-- year --></date> by</resp>
+               <resp>Translation completed from <date><!-- month --> to <!--month-->,
+                     <!-- year --></date> by</resp>
                <persName><!-- Name of Translator --></persName>
             </respStmt>
             <respStmt>
@@ -35,7 +37,8 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
                <persName><!-- Name of Translation Reviewer --></persName>
             </respStmt>
             <respStmt>
-               <resp>Encoding completed from <date><!-- month --> to <!--month-->, <!-- year --></date> by</resp>
+               <resp>Encoding completed from <date><!-- month --> to <!--month-->,
+                     <!-- year --></date> by</resp>
                <persName><!-- Name of Encoder --></persName>
             </respStmt>
             <respStmt>
@@ -46,16 +49,18 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
             </respStmt>
             <respStmt>
                <resp>Assigned <date>Spring 2019</date> Engaged Learner(s)</resp>
-               <persName><!-- Name of Encoder/Proofer --></persName>
-               <persName><!-- Name of Encoder/Proofer --></persName>
-               <persName><!-- Name of Encoder/Proofer --></persName>
+               <persName><!-- Name of Learner --></persName>
+               <persName><!-- Name of Learner --></persName>
+               <persName><!-- Name of Learner --></persName>
             </respStmt>
             <respStmt>
-               <resp>XML transformed into HTML on <date><!-- exact transformation date yyyy-mm-dd --></date> by</resp>
+               <resp>XML transformed into HTML on
+                     <date><!-- exact transformation date yyyy-mm-dd --></date> by</resp>
                <persName ref="rjp">Rebecca J. Parker</persName>
             </respStmt>
             <respStmt>
-               <resp>HTML proofing completed from <date><!-- month --> to <!--month-->, <!-- year --></date> by</resp>
+               <resp>HTML proofing completed from <date><!-- month --> to <!--month-->,
+                     <!-- year --></date> by</resp>
                <persName><!-- Name of Encoder/Proofer --></persName>
                <persName><!-- Name of Encoder/Proofer --></persName>
             </respStmt>
@@ -64,16 +69,21 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
             <sponsor>Danish Arts Foundation</sponsor>
          </titleStmt>
          <publicationStmt>
-            <distributor><!-- name of archive --></distributor>
-            <address>
-               <placeName><!-- city, country of archive--></placeName>
-            </address>
+            <authority>Lili Elbe Digital Archive</authority>
+            <pubPlace>Chicago, IL, USA</pubPlace>
+            <date>July 6th, 2019</date>
+            <availability>
+               <p>Reproduced by courtesy of the <orgName><!-- name of archive --></orgName>
+               </p>
+               <licence>Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
+                  4.0 International licence.</licence>
+            </availability>
          </publicationStmt>
          <sourceDesc>
-            <p/>
+            <p><!-- describe anything you think worth noting about the physical text document from looking at the photograph --></p>
          </sourceDesc>
       </fileDesc>
-  </teiHeader>
+   </teiHeader>
 ````  
   
 ### Other Examples of `<teiHeaders>`  
