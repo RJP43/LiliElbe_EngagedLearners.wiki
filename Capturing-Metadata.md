@@ -4,8 +4,77 @@ Metadata literally means data about data. When preparing digital surrogates, the
 # What the TEI Header?  
 The TEI Header (or the TEI document encoding completed in the `<teiHeader>` element) is designed to store metadata, and it can be very complex when representing a digital surrogate, because it should contain information about the document being represented and whatever is known of its provenance (or origins), as well as information about the person encoding it now and the date and time of its encoding as a TEI document. In the [TEI Header Exercise](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/Exercises/TEIheader_exercise.md) each team of learners will gain some experience with thinking about how to encode metadata following [the TEI Header Section of the TEI Guidelines](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/HD.html) as a standard for sustainable practice and our sample `<teiHeader>` element below.  
   
-## Sample `<teiHeader>`  
-*coming soon*   
+## Sample `<teiHeader>`   
+````
+<teiHeader>
+      <fileDesc>
+         <!-- For Letters -->
+         <titleStmt>
+            <title>Letter to <persName key=""><!-- Person Letter Addressed To --></persName></title>
+            <author>
+               <persName key=""><!-- Writer of Letter --></persName>
+            </author>
+            <respStmt>
+               <resp>Photographed <date>August 16-17, 2017</date> by</resp>
+               <persName ref="plc">Pamela Caughie</persName>
+            </respStmt>
+            <respStmt>
+               <resp>Images prepared by</resp>
+               <persName ref="mg">Matthew Gallagher</persName>
+            </respStmt>
+            <respStmt>
+               <resp>Transcription completed from <date><!-- month --> to <!--month-->, <!-- year --></date> by</resp>
+               <persName><!-- Name of Translator --></persName>
+            </respStmt>
+            <respStmt>
+               <resp>Translation completed from <date><!-- month --> to <!--month-->, <!-- year --></date> by</resp>
+               <persName><!-- Name of Translator --></persName>
+            </respStmt>
+            <respStmt>
+               <resp>Translation reviewed in <date><!-- month --></date>, <!-- year --> by</resp>
+               <persName><!-- Name of Translation Reviewer --></persName>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding completed from <date><!-- month --> to <!--month-->, <!-- year --></date> by</resp>
+               <persName><!-- Name of Encoder --></persName>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding assistance and/or XML proofing completed by</resp>
+               <persName ref="rjp">Rebecca J. Parker</persName>
+               <persName><!-- Name of Encoder/Proofer --></persName>
+               <persName><!-- Name of Encoder/Proofer --></persName>
+            </respStmt>
+            <respStmt>
+               <resp>Assigned <date>Spring 2019</date> Engaged Learner(s)</resp>
+               <persName><!-- Name of Encoder/Proofer --></persName>
+               <persName><!-- Name of Encoder/Proofer --></persName>
+               <persName><!-- Name of Encoder/Proofer --></persName>
+            </respStmt>
+            <respStmt>
+               <resp>XML transformed into HTML on <date><!-- exact transformation date yyyy-mm-dd --></date> by</resp>
+               <persName ref="rjp">Rebecca J. Parker</persName>
+            </respStmt>
+            <respStmt>
+               <resp>HTML proofing completed from <date><!-- month --> to <!--month-->, <!-- year --></date> by</resp>
+               <persName><!-- Name of Encoder/Proofer --></persName>
+               <persName><!-- Name of Encoder/Proofer --></persName>
+            </respStmt>
+            <sponsor>Loyola University Chicago</sponsor>
+            <sponsor>Loyola's Center for Textual Studies and Digital Humanities</sponsor>
+            <sponsor>Danish Arts Foundation</sponsor>
+         </titleStmt>
+         <publicationStmt>
+            <distributor>Ernst Harthern Archives, Arbetarrörelsens Arkiv och Bibliotek (Swedish Labour Movement’s Archives and Library)</distributor>
+            <address>
+               <placeName>Huddinge, Sweden</placeName>
+            </address>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Information about the source</p>
+         </sourceDesc>
+      </fileDesc>
+  </teiHeader>
+````  
   
 ### Other Examples of `<teiHeaders>`  
 
