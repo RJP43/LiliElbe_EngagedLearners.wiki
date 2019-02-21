@@ -6,3 +6,9 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
   
 ## Sample `<teiHeader>`  
 *coming soon*   
+  
+### Other Examples of `<teiHeaders>`  
+
+* The Digital Repository Manager at Northeastern University Libraries, [@sarahjeansweeney](https://github.com/sarahjeansweeney) on GitHub, has a repository called [TEI2MODS ➡️ sample records](https://github.com/sarahjeansweeney/TEI2MODS/tree/master/sample%20records) with a variety of examples. [`tei_full_metadata.xml`](https://github.com/sarahjeansweeney/TEI2MODS/blob/master/sample%20records/tei_full_metadata.xml) being one of the more filled out samples.  
+ 
+* TEI council member and University of Pittsburgh Associate English professor, [@ebeshero](https://github.com/ebeshero) on GitHub, displays the metadata for each document in the [Digital Mitford archive](http://digitalmitford.org/index.html) alongside the encoded transcription. See a [sample letter rendering here](http://digitalmitford.org/getLetterText.php?uri=1818-01-12_WElford.xml) and [the underlying XML (with `<teiHeader>` element) here](http://digitalmitford.org/getLetterTEI.php?letterPath=/db/mitford/letters/1818-01-12_WElford.xml).  
