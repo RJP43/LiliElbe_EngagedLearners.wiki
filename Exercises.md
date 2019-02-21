@@ -2,7 +2,7 @@
 2. Upload two **short** documents to the [sandbox space](https://github.com/RJP43/LiliElbe_EngagedLearners/tree/master/sandbox) following our detailed instructions [here](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Working-in-GitHub#uploading-to-the-sandbox). Recommended document types include recipes, short letters, song lyrics, poetry, or short prose excerpts. Your two documents should have "link-able" content -- similar formatting/structure (ie. 2 poems) and/or be contextually relative to each other (ie. song lyrics and an interview with the artist about the lyrics).   
 3. [XML Exercise](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/Exercises/XML_exercise.md)  
 4. [TEI XML Exercise](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/Exercises/TEIxml_exercise.md) using [Archival Materials](https://github.com/RJP43/LiliElbe_EngagedLearners/tree/master/ProjectDocs/archivalMaterials)   
-5. [TEI Header Exercise](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/Exercises/TEIheader_exercise.md)    
-6. Comment on [Let's Discuss "Storm Clouds on the Horizon" Issue #1](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/1)      
+5. Comment on [Let's Discuss "Storm Clouds on the Horizon" Issue #1](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/1)      
+6. [TEI Header Exercise](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/Exercises/TEIheader_exercise.md)    
 8. Comment on [Let's Discuss Project Assignments Issue #2](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/2)   
-9. Email project distribution of work and workflow to Dr. Caughie and Rebecca  
+9. Email project distribution of work, hour-task expectations, and team workflow to Dr. Caughie and Rebecca.    
