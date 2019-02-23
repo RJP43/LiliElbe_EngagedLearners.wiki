@@ -6,7 +6,7 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
   
 ## Sample `<teiHeader>` 
 
-[Download "RAW" XML containing the teiHeader template here.]https://raw.githubusercontent.com/RJP43/LiliElbe_EngagedLearners/master/ProjectDocs/TEIHeader_Template.xml)  
+[Download "RAW" XML containing the teiHeader template here.](https://raw.githubusercontent.com/RJP43/LiliElbe_EngagedLearners/master/ProjectDocs/TEIHeader_Template.xml)  
   
 ````
 
