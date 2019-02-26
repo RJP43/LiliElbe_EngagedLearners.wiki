@@ -8,6 +8,6 @@ Navigate to HTML-version of assigned text. _See example [HTML proofing view of t
   
 Follow [instructions on how to contribute to group annotations](https://web.hypothes.is/help/annotating-with-groups/). 
   
-Using the assigned text's facsimile images, transcription/translation documents, and the XML from which the HTML is rendered determine if any mistakes in the HTML can be corrected by editing the underlying XML or if the underlying XML is valid, well-formed, and meets [the project's encoding guidelines]() then leave a comment directly on the HTML mistake with the Hypothes.is plugin reporting on the HTML processing issue believed to be causing the mistake in the HTML.   
+Using the assigned text's facsimile images, transcription/translation documents, and the XML from which the HTML is rendered determine if any mistakes in the HTML can be corrected by editing the underlying XML. If the underlying XML is valid, well-formed, and meets [the project's encoding guidelines](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md) then leave a comment directly on the HTML mistake with the Hypothes.is plugin reporting on the HTML processing issue believed to be causing the mistake in the HTML.   
 
-_examples coming soon_  
+_process example(S) coming soon_  
