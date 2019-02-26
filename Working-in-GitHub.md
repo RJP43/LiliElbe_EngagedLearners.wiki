@@ -10,7 +10,7 @@ In the first week of class, we will add each of you as collaborators on this rep
   
 *To download a file, navigate to the file on GitHub and on the right side near the top of the file's content click the button that gives you the "Raw" view of the file. From there you can copy and paste or right click and save.*  
    
-## Using our Issues Board    
+## Using our [Issues Board](https://github.com/RJP43/LiliElbe_EngagedLearners/issues)      
 The issues board is where we expect the most interaction between learners. While the board hosts our specific discussion threads for take-home and in-class exercises on weeks 3 & 4, it is also a place for learners to come with assignment questions and to request course and project assistance. _**Think of this space as a community discussion thread.**_    
 1. When creating a new issue be sure to **assign the issue a label from our [list of labels](https://github.com/RJP43/LiliElbe_EngagedLearners/labels)**. Labels help us keep the issues board organized.
 2. Like most social media sites, GitHub allows you to **mention and notify someone by placing the `@` symbol before the users handle**. Please refer to our [list of Engaged Learners and their pronouns](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Spring-2019---Dr.-Caughie's-Engaged-Learners) to grab fellow repo. collaborators' handles if you wish to "ping" someone in particular or simply copy the text below and paste it in your issue to notify the entire class:
