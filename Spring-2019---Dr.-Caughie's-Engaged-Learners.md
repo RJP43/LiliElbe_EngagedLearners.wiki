@@ -12,7 +12,6 @@ Adeline - [@Dadelinee](https://github.com/Dadelinee) - they/them
 Kate - [@katebarrettmurphy](https://github.com/katebarrettmurphy) - she/her/hers     
 Cristiana - [@bcristiana](https://github.com/bcristiana) - she/her/hers   
 Elle - [@ElleBromer](https://github.com/ElleBromer) - she/her/hers   
-Grace -  - she/her/hers   
 Aliana - [@alicapati](https://github.com/alicapati) - she/her/hers   
 Joaquin - [@joaquindavalosponce](https://github.com/joaquindavalosponce) - he/him/his     
 Katie - [@Katiegriggs24](https://github.com/Katiegriggs24) - she/her/hers     
