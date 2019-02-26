@@ -11,6 +11,7 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
 ````
 
 <!-- In this sample TEI header, we have provided several different examples of how names and dates are to be represented. For names used in the text, whether narrative or historical, the persName element gets the @key attribute with a value that should match their name in the Prosopography. For project team members and organizations use the @ref attribute and the two-letter (or three-letter, if available in the info provided) initials of the person on the persName/orgName elements. For dates notice there are some instances where exact dates are given and other places only month ranges are available. While in this template we have placed certain date formats in particular resp. statements, the matching is arbitrary and encoders should use whichever format fits the info provided for each resp. statement. -->
+
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -36,7 +37,7 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
             <respStmt>
                <resp>Transcription completed from <date><!-- month --> to <!--month-->,
                      <!-- year --></date> by</resp>
-               <persName><!-- Name of Translator --></persName>
+               <persName><!-- Name of Transriber --></persName>
             </respStmt>
             <respStmt>
                <resp>Translation completed from <date><!-- month --> to <!--month-->,
@@ -44,7 +45,7 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
                <persName><!-- Name of Translator --></persName>
             </respStmt>
             <respStmt>
-               <resp>Translation reviewed in <date><!-- month --></date>, <!-- year --> by</resp>
+               <resp>Translation reviewed in <date><!-- month -->, <!-- year --></date> by</resp>
                <persName><!-- Name of Translation Reviewer --></persName>
             </respStmt>
             <respStmt>
