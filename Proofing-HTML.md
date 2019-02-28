@@ -1,6 +1,6 @@
 # Using Hypothes.is  
 
-Follow [instructions to sign-up for a Hypothes.is account](https://web.hypothes.is/help/quick-start-guide/).  
+Follow [instructions to sign-up for a Hypothes.is account](https://web.hypothes.is/help/quick-start-guide/). To install bookmarklet on browsers other than chrome go here - https://web.hypothes.is/start/
   
 Join [our private ELEarners Hypothes.is group](https://hypothes.is/groups/gqWRAb96/elearners).  
 
