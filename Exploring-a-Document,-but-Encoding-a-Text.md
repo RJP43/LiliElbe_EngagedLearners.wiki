@@ -33,9 +33,7 @@ _Note: Two dashes in the middle of a comment are not allowed._ When writing XML 
 ## These are XML Reserved Characters & How To Escape Them:
 `<` less than - `&lt;`      
 `>` greater than - `&gt;`  
-`&` ampersand - `&amp;`  	    
-`'` apostrophe - `&apos;`    
-`"` quotation mark - `&quot;`   
+`&` ampersand - `&amp;`  	       
 
 # Understanding the XML Hierarchy  
 Elements when brought together conform to a particular hierarchy. The following three analogies will help you better understand a *well-formed*, *properly-nested* XML hierarchy:  
