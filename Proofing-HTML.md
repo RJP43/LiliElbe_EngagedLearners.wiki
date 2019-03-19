@@ -4,7 +4,7 @@ Follow [instructions to sign-up for a Hypothes.is account](https://web.hypothes.
   
 Join [our private ELEarners Hypothes.is group](https://hypothes.is/groups/gqWRAb96/elearners).  
 
-Navigate to HTML-version of your assigned text. _See example [HTML proofing view of the American Edition](http://bit.ly/A1_proof)_.  
+Navigate to HTML Proofing URL assigned by Dr. Caughie and Rebecca.
   
 Follow [instructions on how to contribute to group annotations](https://web.hypothes.is/help/annotating-with-groups/). 
   
