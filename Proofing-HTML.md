@@ -1,14 +1,16 @@
 # Using Hypothes.is  
 
-Follow [instructions to sign-up for a Hypothes.is account](https://web.hypothes.is/help/quick-start-guide/). To install bookmarklet on browsers other than chrome go here - https://web.hypothes.is/start/
+1.  Follow [instructions to sign-up for a Hypothes.is account](https://web.hypothes.is/help/quick-start-guide/).  
+**_To install bookmarklet on browsers other than Chrome begin here - https://web.hypothes.is/start/._**
   
-Join [our private ELEarners Hypothes.is group](https://hypothes.is/groups/gqWRAb96/elearners).  
+2.  Join [our private ELEarners Hypothes.is group](https://hypothes.is/groups/gqWRAb96/elearners).  
 
-Navigate to HTML Proofing URL assigned by Dr. Caughie and Rebecca.
+3.  Navigate to the HTML Proofing URL for the text assigned to you by Dr. Caughie.   
+_Engaged Learners, Rebecca (**@RJP43**) will provide your text's HTML link in your assigned project team's issue._    
   
-Follow [instructions on how to contribute to group annotations](https://web.hypothes.is/help/annotating-with-groups/). 
-  
-Using the assigned text's facsimile images, transcription/translation documents, and the XML from which the HTML is rendered determine if any mistakes in the HTML can be corrected by editing the underlying XML. If the underlying XML is valid, well-formed, and meets [the project's encoding guidelines](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md) then leave a comment directly on the HTML mistake with the Hypothes.is plugin reporting on the HTML processing issue believed to be causing the mistake in the HTML.    
+4.  Using the assigned text's facsimile images, transcription/translation documents, and the XML from which the HTML is rendered determine if any mistakes in the HTML can be corrected by editing the underlying XML. Make corrections in the XML and ask Rebecca to re-transform XML in your assigned project team's issue.  
+
+5. If the underlying XML is valid, well-formed, and meets [the project's encoding guidelines](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/encodingGuidelines.md) then using the Hypothes.is plugin highlight and leave a comment (annotate) directly on the HTML site where the mistake is. Follow [instructions on how to contribute to group annotations](https://web.hypothes.is/help/annotating-with-groups/).  
 
 ## Examples  
-**Rebecca will be uploading screenshots as well as a video link during Spring Break.*
+_coming soon_
