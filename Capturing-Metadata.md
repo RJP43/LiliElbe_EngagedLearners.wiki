@@ -135,7 +135,7 @@ Each person on the project team has a special ID (including you as an encoder). 
 </TEI>
 ````  
   
-### Other Examples of `<teiHeaders>`  
+### Other Examples of `<teiHeader> Elements`  
 
 * The Digital Repository Manager at Northeastern University Libraries, [@sarahjeansweeney](https://github.com/sarahjeansweeney) on GitHub, has a repository called [TEI2MODS ➡️ sample records](https://github.com/sarahjeansweeney/TEI2MODS/tree/master/sample%20records) with a variety of examples. [`tei_full_metadata.xml`](https://github.com/sarahjeansweeney/TEI2MODS/blob/master/sample%20records/tei_full_metadata.xml) being one of the more filled out samples.  
  
