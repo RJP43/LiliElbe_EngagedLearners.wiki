@@ -12,9 +12,9 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="LEDA_ODD.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-   <!-- In this sample TEI header, we have provided several different examples of how names and dates are to be represented. 
-      For names used in the text, whether narrative or historical, the persName element gets the @key attribute with a value that should match their name in the Prosopography.
- For project team members and organizations use the @ref attribute and the two-letter (or three-letter, if available in the info provided) initials of the person on the persName elements.-->
+````
+In this sample TEI header, we have provided several different examples of how names and dates are to be represented. For names used in the text, whether narrative or historical, the persName element gets the @key attribute with a value that should match their name in the Prosopography. For project team members and organizations use the @ref attribute and the two-letter (or three-letter, if available in the info provided) initials of the person on the persName elements.  
+````
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -34,21 +34,20 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
             
             <!-- For Editions; Remove the following if not encoding a book chapter -->
             <title><!-- Language --> Edition</title>
-            
+  ````  
+  ````        
             <author>
                <persName key=""><!-- Writer of Letter; or Author of Text --></persName>
             </author>
-            
-            <!-- Formatting dates in <respStmt> elements:            
-            If given exact date(s): <date>Month(written out) day#-day#, Year(as YYYY)</date> <date>Month(written out) day#, Year(as YYYY)</date>
-            If given month range: <date>Month(written out), Year(as YYYY) to Month, Year</date> <date>Month to Month, Same Year</date>
-            If given month: <date>Month(written out), Year(as YYYY)</date>-->
-            
-            <!-- People in <respStmt> elements: 
-            Each person on the project team has a special identifier (including you as an encoder).
-            These IDs should be used in the blank ref attribute-values below. 
-            IDs are created by taking the first and last initial of the person's name. 
-            Some team members have asked to be identified with three initials. Please reference Dr. Caughie as plc and Rebecca Parker as rjp.-->
+  ````            
+**Formatting dates in <respStmt> elements:**              
+ If given exact date(s): `<date>Month(written out) day#-day#, Year(as YYYY)</date>` OR `<date>Month(written out) day#, Year(as YYYY)</date>`  
+If given month range: `<date>Month(written out), Year(as YYYY) to Month, Year</date>` OR `<date>Month to Month, Same Year</date>`
+If given month: `<date>Month(written out), Year(as YYYY)</date>`  
+  
+**People in <respStmt> elements:**   
+Each person on the project team has a special ID (including you as an encoder). These IDs should be used in the blank ref attribute-values below. IDs are created by taking the first and last initial of the person's name. Some team members have asked to be identified with three initials. Please reference Dr. Caughie as `plc` and Rebecca Parker as `rjp`.  
+````
             <respStmt>
                <resp>Photographed <date><!--insert date; see formatting suggestions above--></date>
                   by</resp>
@@ -99,6 +98,8 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
                <persName ref=""><!-- Name of Proofer --></persName>
                <!-- Remove any additional persName elements not used -->
             </respStmt>
+````
+````
             <sponsor>Loyola University Chicago</sponsor>
             <sponsor>Loyola's Center for Textual Studies and Digital Humanities</sponsor>
          </titleStmt>
@@ -111,13 +112,17 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
                   <placeName><!-- location of archive --></placeName>
                </p>
                <licence>Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike
-                  4.0 International licence.</licence>
+                  4.0 International license.</licence>
             </availability>
          </publicationStmt>
+````
+````
          <sourceDesc>
             <p><!-- describe anything worth noting about the physical text document from looking at the facsimile images;
                encoder's description must be in complete, logical sentences --></p>
          </sourceDesc>
+````
+````
       </fileDesc>
    </teiHeader>
    <text>
