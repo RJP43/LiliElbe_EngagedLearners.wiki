@@ -5,4 +5,4 @@
 5. Comment on [Let's Discuss "Storm Clouds on the Horizon" Issue #1](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/1)      
 6. [TEI Header Exercise](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/Exercises/TEIheader_exercise.md)    
 8. Comment on [Let's Discuss Project Assignments Issue #2](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/2)   
-9. Email project distribution of work, hour-task expectations, and team workflow to Dr. Caughie and Rebecca.    
+9. Complete project-team tasks assigned on [Issues Board](https://github.com/RJP43/LiliElbe_EngagedLearners/issues)    
