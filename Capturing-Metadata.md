@@ -6,7 +6,9 @@ The TEI Header (or the TEI document encoding completed in the `<teiHeader>` elem
   
 ## Sample `<teiHeader>` 
 
-[Download "RAW" XML containing the teiHeader template here.](https://raw.githubusercontent.com/RJP43/LiliElbe_EngagedLearners/master/ProjectDocs/TEIHeader_Template.xml)  
+[Download "RAW" XML containing the teiHeader template here.](https://raw.githubusercontent.com/RJP43/LiliElbe_EngagedLearners/master/ProjectDocs/TEIHeader_Template.xml)   
+OR   
+Copy/Paste from the `code` segments below each section of the `<teiHeader>` element that applies to the specific XML text-type you are working with.     
   
 ````
 <?xml version="1.0" encoding="UTF-8"?>
@@ -48,7 +50,7 @@ If given month range: `<date>Month(written out), Year(as YYYY) to Month, Year</d
 If given month: `<date>Month(written out), Year(as YYYY)</date>`   
   
 **People in <respStmt> elements:**   
-Each person on the project team has a special ID (including you as an encoder). These IDs should be used in the blank ref attribute-values below. IDs are created by taking the first and last initial of the person's name. Some team members have asked to be identified with three initials. Please reference Dr. Caughie as `plc` and Rebecca Parker as `rjp`.  
+Each person on the project team has a special ID (including you as an encoder). These IDs should be used in the blank ref attribute-values below. IDs are created by taking the first and last initial of the person's name. Some team members have asked to be identified with three initials. If encoding supplemental materials (letters, articles, book sections) reference our [teiHeader information spreadsheet](https://docs.google.com/spreadsheets/d/1yrAgk_F5xjuH9PuGPC4IcQKpynV04X9tASpehm_9-vQ/edit?usp=drivesdk) for `<respStmt>` info. as well as our [list of identified team member IDs](https://github.com/RJP43/LiliElbe_EngagedLearners/issues/35#issuecomment-476646163).     
 ````
             <respStmt>
                <resp>Photographed <date><!--insert date; see formatting suggestions above--></date>
