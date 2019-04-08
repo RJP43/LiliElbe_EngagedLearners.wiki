@@ -15,7 +15,8 @@ Copy/Paste from the `code` segments below each section of the `<teiHeader>` elem
 <?xml-model href="LEDA_ODD.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
 ````
-In this sample TEI header, we have provided several different examples of how names and dates are to be represented. For names used in the text, whether narrative or historical, the `<persName>` element gets the `@key` attribute with a value that should match the person's name in the [Prosopography](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_Prosopography.xml). For project team members  on the `<persName>` element use the `@ref` attribute and the attribute-value should be the two-letter (or three-letter, if available in the info provided) initials of the person being referenced as `<resp>` or responsible for something with in a `<respStmt>`.    
+In this sample TEI header, we have provided several different examples of how names and dates are to be represented. For names used in the text, whether narrative or historical, the `<persName>` element gets the `@key` attribute with a value that should match the person's name in the [Prosopography](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/ProjectDocs/LEDA_Prosopography.xml). For project team members  on the `<persName>` element use the `@ref` attribute and the attribute-value should be the two-letter (or three-letter, if available in the info provided) initials of the person being referenced as `<resp>` or responsible for something with in a `<respStmt>`.  
+### Title     
 ````
    <teiHeader>
       <fileDesc>
@@ -37,11 +38,13 @@ In this sample TEI header, we have provided several different examples of how na
             <!-- For Editions; Remove the following if not encoding a book chapter -->
             <title><!-- Language --> Edition</title>
   ````  
+### Author  
   ````        
             <author>
                <persName key=""><!-- Writer of Letter; or Author of Text --></persName>
             </author>
-  ````            
+  ````   
+### Responsibility Statements - Formatting dates and Adding Team Member IDs           
 **Formatting dates in <respStmt> elements:**    
 If given exact date(s): `<date>Month(written out) day#-day#, Year(as YYYY)</date>` OR `<date>Month(written out) day#, Year(as YYYY)</date>`  
   
@@ -103,6 +106,7 @@ Each person on the project team has a special ID (including you as an encoder). 
                <!-- Remove any additional persName elements not used -->
             </respStmt>
 ````
+### Archive and Publication Info.    
 ````
             <sponsor>Loyola University Chicago</sponsor>
             <sponsor>Loyola's Center for Textual Studies and Digital Humanities</sponsor>
@@ -120,15 +124,17 @@ Each person on the project team has a special ID (including you as an encoder). 
             </availability>
          </publicationStmt>
 ````
+### Source Description   
 ````
          <sourceDesc>
             <p><!-- describe anything worth noting about the physical text document from looking at the facsimile images;
                encoder's description must be in complete, logical sentences --></p>
          </sourceDesc>
-````
-````
       </fileDesc>
    </teiHeader>
+````
+### Body Section (gets replaced by basic text-type encoding)   
+````    
    <text>
       <body>
          <p>Some text here.</p>
