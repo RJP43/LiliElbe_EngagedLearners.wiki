@@ -32,8 +32,9 @@ In this sample TEI header, we have provided several different examples of how na
                <date><!-- article publication date in yyyy-mm-dd --></date></title>
             
             <!-- For Book Chapters; Remove the following if not encoding a book chapter -->
-            <title><!-- Chapter Title if not just numerical value; otherwise "Chapter #" --> within
-               <!-- Book Title --></title>
+            <title><!-- Chapter Title (in English) if not just numerical value; otherwise "Chapter #" --> within
+               <hi rend="italics"><!-- Book Title --></hi></title>
+            <!-- Example: <title>Foreword within <hi rend="italics">Man into Woman</hi></title> -->
             
             <!-- For Editions; Remove the following if not encoding a book chapter -->
             <title><!-- Language --> Edition</title>
