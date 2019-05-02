@@ -1,5 +1,5 @@
 **Instructors**  
-Rebecca / Miss Parker - rparker3 (at) luc (dot) edu - [@RJP43](https://github.com/RJP43) - she/her/hers  
+Rebecca / Miss Parker - rparker3 (at) luc (dot) edu - [@RJP43](https://github.com/RJP43) - she/her/hers - [:octocat:engagement](https://github.com/RJP43/LiliElbe_EngagedLearners/search?q=rjp43&unscoped_q=rjp43)  
 Dr. Caughie - pcaughi (at) luc (dot) edu - [@profPLC](https://github.com/ProfPLC) - she/her/hers      
    
 **Experienced Learners**  
