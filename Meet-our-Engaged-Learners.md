@@ -37,5 +37,5 @@ Anais - [@anais-turiello](https://github.com/anais-turiello) - she/her/hers - [:
 Ran - [@Bossa12](https://github.com/Bossa12) - she/her/hers - [:octocat:](https://github.com/RJP43/LiliElbe_EngagedLearners/commits?author=Bossa12) [:speech_balloon:](https://github.com/RJP43/LiliElbe_EngagedLearners/search?q=Bossa12&unscoped_q=Bossa12) [:nerd_face:](https://github.com/RJP43/LiliElbe_EngagedLearners/search?q=Ran&unscoped_q=Ran)                
   
 **Guest Learners**    
-Kristen - [@kejcat](https://github.com/kejcat) - she/her/hers  
+Kristin - [@kejcat](https://github.com/kejcat) - she/her/hers - [:octocat:](https://github.com/RJP43/LiliElbe_EngagedLearners/commits?author=kejcat) [:speech_balloon:](https://github.com/RJP43/LiliElbe_EngagedLearners/search?q=kejcat&unscoped_q=kejcat) [:nerd_face:](https://github.com/RJP43/LiliElbe_EngagedLearners/search?q=Kristin&unscoped_q=Kristin)               
 Caroline - [@cmccraw](https://github.com/cmccraw) - she/her/hers
