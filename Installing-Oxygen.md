@@ -1,4 +1,4 @@
-# Complete BEFORE our February 5th class meeting:   
+# Complete BEFORE class meeting:   
 Please download and install, on your personal computers, the [oXygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html).   
 ![oXygen XML Editor Logo](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/oxygen190x62.png)  
 
@@ -15,7 +15,7 @@ contributing complimentary extended [oXygen XML
 editor](http://www.oxygenxml.com) 90-day trial licenses for the use of our
 Engaged Learning course. **We will register oXygen together on the first day of class.**
 
-# Complete In-Class on February 5th: 
+# Complete In-Class: 
 1. Go into the oXygen Editor, and on the top file menu, find `Help` > `Register`.   
   
 2. In the dialog box, copy and paste all lines of the license key. You will need to paste in the entire license key including the start and end markers.  
