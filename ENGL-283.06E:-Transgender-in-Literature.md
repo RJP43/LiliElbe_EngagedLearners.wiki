@@ -31,7 +31,7 @@ Stryker, Susan. Chapters 1 and 2 from [Transgender History (2008)](https://ebook
 
 ***
  
-# Welcome, Lili Elbe Digital Archive Engaged Learners!  
+# Welcome, Spring 2019 Lili Elbe Digital Archive Engaged Learners!  
 This module was created for Dr. Pamela Caughie's [Spring 2019 ENGL-283 Transgender Literature course](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/ENGL-283.06E:-Transgender-in-Literature) and as a contribution to the [Lili Elbe Digital Archive](http://lilielbe.org/). The lessons and exercises constructed for this course incorporate materials from [Dr. Elisa Beshero-Bondar](https://github.com/ebeshero)'s [Digital Humanities courses](http://dh.newtfire.org/), the [Digital Mitford Coding School](https://digitalmitford.github.io/DigMitCS/), the [Text Encoding Initiative's learning resources](http://www.tei-c.org/Support/Learn/), [GitHub Guides](https://guides.github.com/), and the [GitHub Help](https://help.github.com/) resources. **This repository is public-facing, therefore, the lessons and exercises herein are licensed under a [CC BY-NC-SA license](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).**       
   
 ## Course Quick Links:
@@ -43,7 +43,7 @@ Getting Started - [Welcome Lili Elbe Engaged Learners WIKI](https://github.com/R
   
 Project Manager - Emily Datskou - manintowoman@gmail.com  [backup email: ecottrell@luc.edu]   
   
-# Spring 2019 Engaged Learners' Survey  
+## Spring 2019 Engaged Learners' Survey  
 This survey helps the Lili Elbe Digital Archive project team assess our students' digital literacy and determine areas of interest/skills related to the project's continual development. Please note, not all of the technologies mentioned in this survey will be prioritized in the engaged learning course; however, it is important that you answer ALL of the questions as honestly as possible in order for us to adjust our course materials. Please know you are not expected to have any experience with digital language/software. We are only surveying the level of the class as a whole.  
    
 Please complete [this survey](https://docs.google.com/forms/d/e/1FAIpQLScgWxgLPNLUVqZAmhf6eJAskp8Oaw1h1rq5NdMjvWKkU14mCg/viewform) by **January 22nd**. 
