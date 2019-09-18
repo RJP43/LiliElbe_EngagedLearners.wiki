@@ -1,7 +1,7 @@
 # Getting Started with GitHub  
   
 Here is the quick, shareable link to our main GitHub Repository - http://bit.ly/ELEarners.  
-Fall 2019 Learners should use this link - https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki  
+Fall 2019 Learners should use this link - http://bit.ly/ELfall19.  
   
 Each Learner is tasked with creating a GitHub account. GitHub Guides - [https://guides.github.com](https://guides.github.com) - is a great resource for learning more about using GitHub. Learners are encouraged to engage with the tutorials there prior to our February class meetings.  Please reach out with any questions - rparker3 (at) luc (dot) edu!   
   
