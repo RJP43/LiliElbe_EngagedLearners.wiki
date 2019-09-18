@@ -40,7 +40,7 @@ If you put your cursor inside an open tag (after the element’s name) and type 
 
 To wrap an element around a portion of text, select that text and hit Ctrl E or Command E (on a Mac).  
   
-To write a comment: `<!-- --/>` _We encourage you to use XML comments to document any questions or notes, or to mark where you left off when encoding.  
+To write a comment: `<!-- --/>` _We encourage you to use XML comments to document any questions or notes, or to mark where you left off when encoding._
    
 Press Control (Command on Mac) + Shift + V to validate your file.  
   
