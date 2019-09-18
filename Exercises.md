@@ -9,4 +9,4 @@
 9. Complete project-team tasks assigned on [Issues Board](https://github.com/RJP43/LiliElbe_EngagedLearners/issues) 
   
 ## Fall 2019 Practicum 
-Please refer to [Caroline McCraw's fork](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki).    
+Please refer to [Caroline McCraw's fork](http://bit.ly/ELfall19).    
