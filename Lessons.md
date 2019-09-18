@@ -4,4 +4,4 @@
 3. [Capturing Metadata in `<teiHeader>`](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Capturing-Metadata)   
     
 ## Fall 2019 Practicum 
-Please refer to [Caroline McCraw's fork](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki).   
+Please refer to [Caroline McCraw's fork](http://bit.ly/ELfall19).   
