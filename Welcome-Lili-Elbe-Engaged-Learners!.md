@@ -12,7 +12,8 @@ Each Learner is tasked with creating a GitHub account. GitHub Guides - [https://
 3. Under "Tailor Your Experiences" - You can either skip this step (located at the bottom of the screen) or make some selections that will customize your login dashboard slightly to display projects available on the platform linked to your selected interests.    
 4. Verify your email address via your email - you will receive a verification email via GitHub - For more information regarding email verification please see https://help.github.com/articles/verifying-your-email-address/. An example of the verification email is available [here](https://github.com/RJP43/LiliElbe_EngagedLearners/blob/master/WIKIandREADMEmaterials/exampleVerifyEmail_GitHubEmail.png) for your reference. 
 5. **Immediately, send your GitHub username/handle (example: @blahblah) via email to your course's technical assistant - either rparker3 (at) luc (dot) edu or cmccraw (at) luc (dot) edu.** This step is necessary to add you as a collaborator on the course repository.  
-6. Navigate back to our class repository - http://bit.ly/ELEarners 
+6. Navigate back to our class repository - http://bit.ly/ELEarners   
+  
 **Optional:**   
 1. Click on “watch” (in the upper right-hand corner of our class repository) in order for an email to be sent to you any time anyone updates something in our GitHub repository. _You need to verify your account via your email address before you will be able to complete this step._   
 2. Click on “star” (also in the upper right-hand corner) so our class repository appears on your main GitHub dashboard/newsfeed. _You need to verify your account via your email address before you will be able to complete this step._   
