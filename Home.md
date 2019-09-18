@@ -2,7 +2,7 @@ Meet our [Spring 2019 Engaged Learners](https://github.com/RJP43/LiliElbe_Engage
   
 Learn more about Dr. Caughie's [Spring 2019 Engaged Learning Course](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/ENGL-283.06E:-Transgender-in-Literature). 
 
-See Caroline McCraw's [Fall 2019 Engaged Learning practicum](https://github.com/cmccraw/LiliElbe_EngagedLearners/wiki) for our most recent student adventures. 
+See Caroline McCraw's [Fall 2019 Engaged Learning practicum](http://bit.ly/ELfall19) for our most recent student adventures. 
   
 Engaged Learners, please begin with our [Welcome Learners Wiki Page](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Welcome-Lili-Elbe-Engaged-Learners!). 
 
