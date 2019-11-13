@@ -1,4 +1,4 @@
-_**Meet our [Spring 2019 Engaged Learners](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Spring-2019---Dr.-Caughie's-Engaged-Learners).**_ 
+_**Meet our [Spring 2019 Engaged Learners](https://github.com/RJP43/LiliElbe_EngagedLearners/wiki/Meet-our-Engaged-Learners).**_ 
   
 ***  
   
